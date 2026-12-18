@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- App Sandbox: off, decided 2026-12-17. It is only required for the Mac App Store; MacSDS is
+	     published on bigjim.tv. Sandboxed, every scanner card would need the user's permission through an
+	     Open dialog, and the app's backups and family confirmations would live in its container, apart
+	     from sdscard's in ~/Library/Application Support/MacSDS. -->
+	<key>com.apple.security.app-sandbox</key>
+	<false/>
+</dict>
+</plist>

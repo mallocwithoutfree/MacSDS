@@ -1,0 +1,19 @@
+{"created_at": "2026-12-16T03:12:59Z", "endpoint": "usb://SDS100", "schema": "sds200.capture", "version": 1}
+{"connected": true, "delay_ms": 26.346, "direction": "connection"}
+{"data": "GSI", "delay_ms": 0.103, "direction": "tx"}
+{"data": "GSI,<XML>,", "delay_ms": 25.385, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "delay_ms": 0.044, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "delay_ms": 1.219, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "delay_ms": 0.031, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"56844\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "delay_ms": 0.027, "direction": "rx"}
+{"data": "  <Department Name=\"Arkansas DOT - Arkansas Highway Police (AHP)\" Index=\"57916\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "delay_ms": 0.649, "direction": "rx"}
+{"data": "  <TGID Name=\"District 3 - Dispatch\" Index=\"57930\" Avoid=\"Off\" TGID=\"TGID:3215\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Law Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "delay_ms": 1.207, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:1\" U_Id=\"UID:1\" />", "delay_ms": 0.043, "direction": "rx"}
+{"data": "  <Site Name=\"Fayetteville Simulcast\" Index=\"57063\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "delay_ms": 0.742, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 857.737500MHz\" IFX=\"Off\" SAS=\"NAC 184h\" SAD=\"None\" />", "delay_ms": 0.033, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"7\" SQL=\"2\" Sig=\"3\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-107\" />", "delay_ms": 0.981, "direction": "rx"}
+{"data": "  <ViewDescription>", "delay_ms": 0.036, "direction": "rx"}
+{"data": "  </ViewDescription>", "delay_ms": 0.022, "direction": "rx"}
+{"data": "</ScannerInfo>", "delay_ms": 0.025, "direction": "rx"}
+{"connected": false, "delay_ms": 409.374, "direction": "connection"}

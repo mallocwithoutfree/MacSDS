@@ -1,0 +1,7 @@
+{"created_at": "2026-12-16T03:12:44Z", "endpoint": "usb://SDS100", "schema": "sds200.capture", "version": 1}
+{"connected": true, "delay_ms": 27.978, "direction": "connection"}
+{"data": "MDL", "delay_ms": 0.094, "direction": "tx"}
+{"data": "MDL,SDS100", "delay_ms": 1.158, "direction": "rx"}
+{"data": "VER", "delay_ms": 452.204, "direction": "tx"}
+{"data": "VER,Version 1.10.00", "delay_ms": 2.841, "direction": "rx"}
+{"connected": false, "delay_ms": 450.279, "direction": "connection"}

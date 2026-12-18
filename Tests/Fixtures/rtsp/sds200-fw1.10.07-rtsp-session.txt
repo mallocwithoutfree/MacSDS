@@ -1,0 +1,411 @@
+---       58.0 ms C->S
+OPTIONS rtsp://192.168.3.1/au:scanner.au RTSP/1.0
+CSeq: 1
+User-Agent: MacSDS-evidence
+
+---      103.9 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 1
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Content-Length: 0
+
+
+---      104.1 ms C->S
+DESCRIBE rtsp://192.168.3.1/au:scanner.au RTSP/1.0
+CSeq: 2
+User-Agent: MacSDS-evidence
+Accept: application/sdp
+
+---      234.6 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 2
+Server: Scanner Audio Server 0.0.1
+Content-Base: rtsp://192.168.3.1/au:scanner.au/
+Content-Length: 157
+Content-Type: application/sdp
+
+v=0
+o=- 0000000000 0000000000 IN IP4 127.0.0.1
+s=scanner.au
+c=IN IP4 0.0.0.0
+t=0 0
+a=sdplang:en
+a=control:*
+m=audio 0 RTP/AVP 0
+a=control:trackID=1
+
+---      235.0 ms C->S
+SETUP rtsp://192.168.3.1/au:scanner.au/trackID=1 RTSP/1.0
+CSeq: 3
+User-Agent: MacSDS-evidence
+Transport: RTP/AVP;unicast;client_port=63840
+
+---      735.2 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 3
+Server: Scanner Audio Server 0.0.1
+Session: 2295310000
+Transport: RTP/AVP;unicast;client_port=63840;source=192.168.3.1;server_port=56004;ssrc=794435802
+Content-Length: 0
+
+
+---      735.4 ms C->S
+PLAY rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 4
+User-Agent: MacSDS-evidence
+Session: 2295310000
+Range: npt=0.000-
+
+---     1234.0 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 4
+RTP-Info: url=rtsp://192.168.3.1/au:scanner.au/trackID=1,seq=1,rtptime=0
+Server: Scanner Audio Server 0.0.1
+Session: 2295310000
+Content-Length: 0
+
+
+---    16237.3 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 5
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---    16263.0 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 5
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---    31273.9 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 6
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---    31289.0 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 6
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---    46314.9 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 7
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---    46356.5 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 7
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---    61396.3 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 8
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---    61409.3 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 8
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---    76435.0 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 9
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---    76446.7 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 9
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---    91475.2 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 10
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---    91513.8 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 10
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   106552.9 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 11
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   106593.9 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 11
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   121594.9 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 12
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   121614.8 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 12
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   136633.7 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 13
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   136675.7 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 13
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   151715.5 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 14
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   151757.4 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 14
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   166795.4 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 15
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   166810.8 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 15
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   181834.7 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 16
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   181879.3 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 16
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   196912.3 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 17
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   196931.5 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 17
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   211956.7 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 18
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   212007.1 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 18
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   227032.9 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 19
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   227076.3 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 19
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   242113.7 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 20
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   242154.5 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 20
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   257196.5 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 21
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   257216.2 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 21
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   272236.3 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 22
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   272276.7 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 22
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   287312.0 ms C->S
+GET_PARAMETER rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 23
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   287327.1 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 23
+Public: DESCRIBE, SETUP, TEARDOWN, PLAY, OPTIONS, GET_PARAMETER
+Server: Scanner Audio Server 0.0.1
+Supported: play.basic, con.persistent
+Session: 2295310000
+Content-Length: 0
+
+
+---   301277.3 ms C->S
+TEARDOWN rtsp://192.168.3.1/au:scanner.au/ RTSP/1.0
+CSeq: 24
+User-Agent: MacSDS-evidence
+Session: 2295310000
+
+---   301319.1 ms S->C
+RTSP/1.0 200 OK
+Cache-Control: no-cache
+CSeq: 24
+Server: Scanner Audio Server 0.0.1
+Session: 2295310000
+Content-Length: 0
+
+

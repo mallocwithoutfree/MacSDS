@@ -1,0 +1,157 @@
+{"created_at": "2026-12-16T03:13:01Z", "endpoint": "usb://SDS100", "schema": "sds200.capture", "version": 1}
+{"connected": true, "delay_ms": 26.032, "direction": "connection"}
+{"data": "PSI,500", "delay_ms": 0.117, "direction": "tx"}
+{"data": "PSI,OK", "delay_ms": 1.558, "direction": "rx"}
+{"data": "PSI,<XML>,", "delay_ms": 37.059, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "delay_ms": 1.196, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "delay_ms": 0.058, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "delay_ms": 0.722, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"56844\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "delay_ms": 2.382, "direction": "rx"}
+{"data": "  <Department Name=\"Arkansas DOT - Arkansas Highway Police (AHP)\" Index=\"57916\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "delay_ms": 0.621, "direction": "rx"}
+{"data": "  <TGID Name=\"District 3 - Dispatch\" Index=\"57930\" Avoid=\"Off\" TGID=\"TGID:3215\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Law Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "delay_ms": 2.041, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:1\" U_Id=\"UID:1\" />", "delay_ms": 0.985, "direction": "rx"}
+{"data": "  <Site Name=\"Fayetteville Simulcast\" Index=\"57063\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "delay_ms": 0.032, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 857.737500MHz\" IFX=\"Off\" SAS=\"NAC 184h\" SAD=\"None\" />", "delay_ms": 7.836, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "delay_ms": 1.226, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"7\" SQL=\"2\" Sig=\"3\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-101\" />", "delay_ms": 0.958, "direction": "rx"}
+{"data": "  <ViewDescription>", "delay_ms": 0.048, "direction": "rx"}
+{"data": "  </ViewDescription>", "delay_ms": 0.029, "direction": "rx"}
+{"data": "</ScannerInfo>", "delay_ms": 0.786, "direction": "rx"}
+{"data": "PSI,<XML>,", "delay_ms": 541.749, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "delay_ms": 0.785, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "delay_ms": 0.262, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "delay_ms": 0.648, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"56844\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "delay_ms": 0.901, "direction": "rx"}
+{"data": "  <Department Name=\"Arkansas DOT - Arkansas Highway Police (AHP)\" Index=\"57916\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "delay_ms": 1.414, "direction": "rx"}
+{"data": "  <TGID Name=\"District 3 - Dispatch\" Index=\"57930\" Avoid=\"Off\" TGID=\"TGID:3215\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Law Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "delay_ms": 1.579, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:1\" U_Id=\"UID:1\" />", "delay_ms": 0.933, "direction": "rx"}
+{"data": "  <Site Name=\"Fayetteville Simulcast\" Index=\"57063\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "delay_ms": 0.936, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 857.737500MHz\" IFX=\"Off\" SAS=\"NAC 184h\" SAD=\"None\" />", "delay_ms": 6.386, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "delay_ms": 0.239, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"7\" SQL=\"2\" Sig=\"3\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-106\" />", "delay_ms": 1.432, "direction": "rx"}
+{"data": "  <ViewDescription>", "delay_ms": 0.271, "direction": "rx"}
+{"data": "  </ViewDescription>", "delay_ms": 0.111, "direction": "rx"}
+{"data": "</ScannerInfo>", "delay_ms": 0.114, "direction": "rx"}
+{"data": "PSI,<XML>,", "delay_ms": 532.157, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "delay_ms": 0.609, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "delay_ms": 0.134, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "delay_ms": 6.719, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"56844\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "delay_ms": 2.081, "direction": "rx"}
+{"data": "  <Department Name=\"Arkansas DOT - Arkansas Highway Police (AHP)\" Index=\"57916\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "delay_ms": 1.013, "direction": "rx"}
+{"data": "  <TGID Name=\"District 3 - Dispatch\" Index=\"57930\" Avoid=\"Off\" TGID=\"TGID:3215\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Law Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "delay_ms": 2.097, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:1\" U_Id=\"UID:1\" />", "delay_ms": 0.171, "direction": "rx"}
+{"data": "  <Site Name=\"Fayetteville Simulcast\" Index=\"57063\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "delay_ms": 0.664, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 857.737500MHz\" IFX=\"Off\" SAS=\"NAC 184h\" SAD=\"None\" />", "delay_ms": 0.992, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "delay_ms": 0.17, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"7\" SQL=\"2\" Sig=\"3\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-107\" />", "delay_ms": 1.946, "direction": "rx"}
+{"data": "  <ViewDescription>", "delay_ms": 0.262, "direction": "rx"}
+{"data": "  </ViewDescription>", "delay_ms": 0.619, "direction": "rx"}
+{"data": "</ScannerInfo>", "delay_ms": 0.168, "direction": "rx"}
+{"data": "PSI,<XML>,", "delay_ms": 534.187, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "delay_ms": 0.268, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "delay_ms": 0.55, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "delay_ms": 0.961, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"56844\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "delay_ms": 0.92, "direction": "rx"}
+{"data": "  <Department Name=\"Arkansas DOT - Arkansas Highway Police (AHP)\" Index=\"57916\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "delay_ms": 1.011, "direction": "rx"}
+{"data": "  <TGID Name=\"District 3 - Dispatch\" Index=\"57930\" Avoid=\"Off\" TGID=\"TGID:3215\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Law Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "delay_ms": 2.221, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:1\" U_Id=\"UID:1\" />", "delay_ms": 0.092, "direction": "rx"}
+{"data": "  <Site Name=\"Fayetteville Simulcast\" Index=\"57063\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "delay_ms": 3.695, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 857.737500MHz\" IFX=\"Off\" SAS=\"NAC 184h\" SAD=\"None\" />", "delay_ms": 0.103, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "delay_ms": 4.947, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"7\" SQL=\"2\" Sig=\"2\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-101\" />", "delay_ms": 0.965, "direction": "rx"}
+{"data": "  <ViewDescription>", "delay_ms": 0.265, "direction": "rx"}
+{"data": "  </ViewDescription>", "delay_ms": 0.179, "direction": "rx"}
+{"data": "</ScannerInfo>", "delay_ms": 0.316, "direction": "rx"}
+{"data": "PSI,<XML>,", "delay_ms": 545.774, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "delay_ms": 0.455, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "delay_ms": 0.116, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "delay_ms": 0.131, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"56844\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "delay_ms": 8.452, "direction": "rx"}
+{"data": "  <Department Name=\"Arkansas DOT - Arkansas Highway Police (AHP)\" Index=\"57916\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "delay_ms": 1.444, "direction": "rx"}
+{"data": "  <TGID Name=\"District 3 - Dispatch\" Index=\"57930\" Avoid=\"Off\" TGID=\"TGID:3215\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Law Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "delay_ms": 2.099, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:1\" U_Id=\"UID:1\" />", "delay_ms": 0.177, "direction": "rx"}
+{"data": "  <Site Name=\"Fayetteville Simulcast\" Index=\"57063\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "delay_ms": 0.656, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 857.737500MHz\" IFX=\"Off\" SAS=\"NAC 184h\" SAD=\"None\" />", "delay_ms": 0.984, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "delay_ms": 1.031, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"7\" SQL=\"2\" Sig=\"2\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-112\" />", "delay_ms": 1.052, "direction": "rx"}
+{"data": "  <ViewDescription>", "delay_ms": 0.177, "direction": "rx"}
+{"data": "  </ViewDescription>", "delay_ms": 0.611, "direction": "rx"}
+{"data": "</ScannerInfo>", "delay_ms": 0.094, "direction": "rx"}
+{"data": "PSI,<XML>,", "delay_ms": 526.694, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "delay_ms": 0.48, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "delay_ms": 0.069, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "delay_ms": 1.064, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"56844\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "delay_ms": 1.831, "direction": "rx"}
+{"data": "  <Department Name=\"Arkansas DOT - Arkansas Highway Police (AHP)\" Index=\"57916\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "delay_ms": 2.205, "direction": "rx"}
+{"data": "  <TGID Name=\"District 3 - Dispatch\" Index=\"57930\" Avoid=\"Off\" TGID=\"TGID:3215\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Law Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "delay_ms": 1.999, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:1\" U_Id=\"UID:1\" />", "delay_ms": 0.215, "direction": "rx"}
+{"data": "  <Site Name=\"Fayetteville Simulcast\" Index=\"57063\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "delay_ms": 0.494, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 857.737500MHz\" IFX=\"Off\" SAS=\"NAC 184h\" SAD=\"None\" />", "delay_ms": 1.064, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "delay_ms": 0.083, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"7\" SQL=\"2\" Sig=\"3\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-104\" />", "delay_ms": 1.807, "direction": "rx"}
+{"data": "  <ViewDescription>", "delay_ms": 0.147, "direction": "rx"}
+{"data": "  </ViewDescription>", "delay_ms": 0.058, "direction": "rx"}
+{"data": "</ScannerInfo>", "delay_ms": 0.053, "direction": "rx"}
+{"data": "PSI,<XML>,", "delay_ms": 525.096, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "delay_ms": 0.431, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "delay_ms": 0.612, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "delay_ms": 1.091, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"56844\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "delay_ms": 1.864, "direction": "rx"}
+{"data": "  <Department Name=\"Arkansas DOT - Arkansas Highway Police (AHP)\" Index=\"57916\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "delay_ms": 0.978, "direction": "rx"}
+{"data": "  <TGID Name=\"District 3 - Dispatch\" Index=\"57930\" Avoid=\"Off\" TGID=\"TGID:3215\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Law Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "delay_ms": 2.057, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:1\" U_Id=\"UID:1\" />", "delay_ms": 0.888, "direction": "rx"}
+{"data": "  <Site Name=\"Fayetteville Simulcast\" Index=\"57063\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "delay_ms": 1.066, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 857.737500MHz\" IFX=\"Off\" SAS=\"NAC 184h\" SAD=\"None\" />", "delay_ms": 0.979, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "delay_ms": 0.148, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"7\" SQL=\"2\" Sig=\"3\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"Link\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-105\" />", "delay_ms": 1.891, "direction": "rx"}
+{"data": "  <ViewDescription>", "delay_ms": 0.248, "direction": "rx"}
+{"data": "  </ViewDescription>", "delay_ms": 0.116, "direction": "rx"}
+{"data": "</ScannerInfo>", "delay_ms": 0.377, "direction": "rx"}
+{"data": "PSI,<XML>,", "delay_ms": 526.512, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "delay_ms": 0.477, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "delay_ms": 0.129, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "delay_ms": 0.508, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"56844\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "delay_ms": 1.667, "direction": "rx"}
+{"data": "  <Department Name=\"Arkansas DOT - Arkansas Highway Police (AHP)\" Index=\"57916\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "delay_ms": 1.939, "direction": "rx"}
+{"data": "  <TGID Name=\"District 3 - Dispatch\" Index=\"57930\" Avoid=\"Off\" TGID=\"TGID:3215\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Law Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "delay_ms": 2.369, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:1\" U_Id=\"UID:1\" />", "delay_ms": 0.183, "direction": "rx"}
+{"data": "  <Site Name=\"Fayetteville Simulcast\" Index=\"57063\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "delay_ms": 1.542, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 857.737500MHz\" IFX=\"Off\" SAS=\"NAC 184h\" SAD=\"None\" />", "delay_ms": 0.143, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "delay_ms": 0.785, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"7\" SQL=\"2\" Sig=\"3\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"Link\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-109\" />", "delay_ms": 2.185, "direction": "rx"}
+{"data": "  <ViewDescription>", "delay_ms": 0.239, "direction": "rx"}
+{"data": "  </ViewDescription>", "delay_ms": 0.104, "direction": "rx"}
+{"data": "</ScannerInfo>", "delay_ms": 0.099, "direction": "rx"}
+{"data": "PSI,<XML>,", "delay_ms": 525.832, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "delay_ms": 0.534, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "delay_ms": 0.126, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "delay_ms": 1.032, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"56844\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "delay_ms": 0.804, "direction": "rx"}
+{"data": "  <Department Name=\"Arkansas DOT - Arkansas Highway Police (AHP)\" Index=\"57916\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "delay_ms": 1.59, "direction": "rx"}
+{"data": "  <TGID Name=\"District 3 - Dispatch\" Index=\"57930\" Avoid=\"Off\" TGID=\"TGID:3215\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Law Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "delay_ms": 1.459, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:1\" U_Id=\"UID:1\" />", "delay_ms": 1.141, "direction": "rx"}
+{"data": "  <Site Name=\"Fayetteville Simulcast\" Index=\"57063\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "delay_ms": 1.091, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 857.737500MHz\" IFX=\"Off\" SAS=\"NAC 184h\" SAD=\"None\" />", "delay_ms": 0.747, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "delay_ms": 0.077, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"7\" SQL=\"2\" Sig=\"2\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"Link\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-107\" />", "delay_ms": 1.921, "direction": "rx"}
+{"data": "  <ViewDescription>", "delay_ms": 0.111, "direction": "rx"}
+{"data": "  </ViewDescription>", "delay_ms": 0.902, "direction": "rx"}
+{"data": "</ScannerInfo>", "delay_ms": 0.271, "direction": "rx"}
+{"data": "PSI,<XML>,", "delay_ms": 536.161, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "delay_ms": 0.949, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "delay_ms": 0.124, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "delay_ms": 1.742, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"56844\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "delay_ms": 0.96, "direction": "rx"}
+{"data": "  <Department Name=\"Arkansas DOT - Arkansas Highway Police (AHP)\" Index=\"57916\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "delay_ms": 0.883, "direction": "rx"}
+{"data": "  <TGID Name=\"District 3 - Dispatch\" Index=\"57930\" Avoid=\"Off\" TGID=\"TGID:3215\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Law Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "delay_ms": 1.958, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:1\" U_Id=\"UID:1\" />", "delay_ms": 0.141, "direction": "rx"}
+{"data": "  <Site Name=\"Fayetteville Simulcast\" Index=\"57063\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "delay_ms": 0.926, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 857.737500MHz\" IFX=\"Off\" SAS=\"NAC 184h\" SAD=\"None\" />", "delay_ms": 0.967, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "delay_ms": 0.087, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"7\" SQL=\"2\" Sig=\"2\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"Link\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-103\" />", "delay_ms": 2.036, "direction": "rx"}
+{"data": "  <ViewDescription>", "delay_ms": 0.175, "direction": "rx"}
+{"data": "  </ViewDescription>", "delay_ms": 0.061, "direction": "rx"}
+{"data": "</ScannerInfo>", "delay_ms": 0.057, "direction": "rx"}
+{"data": "PSI,0", "delay_ms": 66.092, "direction": "tx"}
+{"data": "PSI,OK", "delay_ms": 1.455, "direction": "rx"}
+{"connected": false, "delay_ms": 443.853, "direction": "connection"}

@@ -1,0 +1,7 @@
+{"created_at": "2026-12-16T03:55:45Z", "endpoint": "udp://192.168.3.1:50536", "schema": "sds200.capture", "version": 1}
+{"connected": true, "delay_ms": 3.938, "direction": "connection"}
+{"data": "VOL", "delay_ms": 4.741, "direction": "tx"}
+{"data": "VOL,4", "datagram": 1, "delay_ms": 5.025, "direction": "rx"}
+{"data": "SQL", "delay_ms": 429.594, "direction": "tx"}
+{"data": "SQL,9", "datagram": 2, "delay_ms": 10.52, "direction": "rx"}
+{"connected": false, "delay_ms": 422.653, "direction": "connection"}

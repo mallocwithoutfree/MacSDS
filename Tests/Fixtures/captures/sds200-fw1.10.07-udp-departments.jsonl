@@ -1,0 +1,188 @@
+{"created_at": "2026-12-16T04:14:28Z", "endpoint": "udp://192.168.3.1:50536", "schema": "sds200.capture", "version": 1}
+{"connected": true, "delay_ms": 3.664, "direction": "connection"}
+{"data": "GLT,DEPT,55453", "delay_ms": 0.098, "direction": "tx"}
+{"data": "GLT,<XML>,", "datagram": 1, "delay_ms": 19.691, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 1, "delay_ms": 0.092, "direction": "rx"}
+{"data": "<GLT>", "datagram": 1, "delay_ms": 0.028, "direction": "rx"}
+{"data": "  <DEPT Index=\"56419\" TGroupId=\"9604\" Name=\"Arkansas County (01)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 1, "delay_ms": 0.02, "direction": "rx"}
+{"data": "  <DEPT Index=\"56423\" TGroupId=\"9600\" Name=\"Arkansas Department of Beverage and Tobacco Control (ADBTC)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 1, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  <DEPT Index=\"56431\" TGroupId=\"9598\" Name=\"Arkansas Department of Corrections (ADC)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 1, "delay_ms": 0.057, "direction": "rx"}
+{"data": "  <DEPT Index=\"56447\" TGroupId=\"9574\" Name=\"Arkansas Department of Emergency Management (ADEM)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 1, "delay_ms": 0.097, "direction": "rx"}
+{"data": "  <DEPT Index=\"56505\" TGroupId=\"9592\" Name=\"Arkansas Department of Military Affairs (ADMA)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 1, "delay_ms": 0.043, "direction": "rx"}
+{"data": "  <DEPT Index=\"56517\" TGroupId=\"9597\" Name=\"Arkansas Department of Parks and Tourism (ADPT)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 1, "delay_ms": 0.042, "direction": "rx"}
+{"data": "  <DEPT Index=\"56527\" TGroupId=\"9594\" Name=\"Arkansas DOT - Arkansas Highway Police (AHP)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 1, "delay_ms": 0.039, "direction": "rx"}
+{"data": "  <DEPT Index=\"56569\" TGroupId=\"9596\" Name=\"Arkansas Game and Fish Commission (AGFC)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 1, "delay_ms": 0.037, "direction": "rx"}
+{"data": "  <DEPT Index=\"56605\" TGroupId=\"9595\" Name=\"Arkansas State Forestry Commission (AFC)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 1, "delay_ms": 0.039, "direction": "rx"}
+{"data": "  <Footer No=\"1\" EOT=\"0\"/>", "datagram": 1, "delay_ms": 0.037, "direction": "rx"}
+{"data": "</GLT>", "datagram": 1, "delay_ms": 0.032, "direction": "rx"}
+{"data": "GLT,<XML>,", "datagram": 2, "delay_ms": 1.131, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 2, "delay_ms": 0.061, "direction": "rx"}
+{"data": "<GLT>", "datagram": 2, "delay_ms": 0.033, "direction": "rx"}
+{"data": "  <DEPT Index=\"56615\" TGroupId=\"24867\" Name=\"Arkansas Valley Electric Co-op\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 2, "delay_ms": 0.022, "direction": "rx"}
+{"data": "  <DEPT Index=\"56633\" TGroupId=\"11163\" Name=\"Ashley County (02)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 2, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <DEPT Index=\"56637\" TGroupId=\"9575\" Name=\"AWIN Emergency Medical Services Pool (EMS)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 2, "delay_ms": 0.041, "direction": "rx"}
+{"data": "  <DEPT Index=\"56675\" TGroupId=\"27687\" Name=\"AWIN Fire Pool (FIRE)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 2, "delay_ms": 0.031, "direction": "rx"}
+{"data": "  <DEPT Index=\"56701\" TGroupId=\"9571\" Name=\"AWIN Law Enforcement Pool (LAW)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 2, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  <DEPT Index=\"56731\" TGroupId=\"9572\" Name=\"AWIN Mutual Aid Channel Pool (MAC)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 2, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  <DEPT Index=\"56765\" TGroupId=\"11597\" Name=\"Baxter County (03)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 2, "delay_ms": 0.034, "direction": "rx"}
+{"data": "  <DEPT Index=\"56769\" TGroupId=\"31353\" Name=\"Benton County (04) - Public Safety\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 2, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"56813\" TGroupId=\"21469\" Name=\"Benton County (04) - Rogers\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 2, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"56921\" TGroupId=\"31672\" Name=\"Benton County (04) - Siloam Springs\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 2, "delay_ms": 0.033, "direction": "rx"}
+{"data": "  <Footer No=\"2\" EOT=\"0\"/>", "datagram": 2, "delay_ms": 0.026, "direction": "rx"}
+{"data": "</GLT>", "datagram": 2, "delay_ms": 0.019, "direction": "rx"}
+{"data": "GLT,<XML>,", "datagram": 3, "delay_ms": 1.391, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 3, "delay_ms": 0.075, "direction": "rx"}
+{"data": "<GLT>", "datagram": 3, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"56947\" TGroupId=\"14788\" Name=\"Boone County (05)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 3, "delay_ms": 0.019, "direction": "rx"}
+{"data": "  <DEPT Index=\"56951\" TGroupId=\"9605\" Name=\"Bradley County (06)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 3, "delay_ms": 0.022, "direction": "rx"}
+{"data": "  <DEPT Index=\"56955\" TGroupId=\"12398\" Name=\"Calhoun County (07)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 3, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"56959\" TGroupId=\"14872\" Name=\"Carroll County (08)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 3, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <DEPT Index=\"56963\" TGroupId=\"9606\" Name=\"Chicot County (09)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 3, "delay_ms": 0.031, "direction": "rx"}
+{"data": "  <DEPT Index=\"56967\" TGroupId=\"9607\" Name=\"Clark County (10)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 3, "delay_ms": 0.06, "direction": "rx"}
+{"data": "  <DEPT Index=\"56971\" TGroupId=\"16137\" Name=\"Clay County (11)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 3, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"56975\" TGroupId=\"9608\" Name=\"Cleburne County (12)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 3, "delay_ms": 0.029, "direction": "rx"}
+{"data": "  <DEPT Index=\"56981\" TGroupId=\"9609\" Name=\"Cleveland County (13)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 3, "delay_ms": 0.031, "direction": "rx"}
+{"data": "  <DEPT Index=\"56985\" TGroupId=\"25050\" Name=\"Colleges And Universities\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 3, "delay_ms": 0.029, "direction": "rx"}
+{"data": "  <DEPT Index=\"57057\" TGroupId=\"9610\" Name=\"Columbia County (14)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 3, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <Footer No=\"3\" EOT=\"0\"/>", "datagram": 3, "delay_ms": 0.037, "direction": "rx"}
+{"data": "</GLT>", "datagram": 3, "delay_ms": 0.037, "direction": "rx"}
+{"data": "GLT,<XML>,", "datagram": 4, "delay_ms": 1.529, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 4, "delay_ms": 0.039, "direction": "rx"}
+{"data": "<GLT>", "datagram": 4, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <DEPT Index=\"57061\" TGroupId=\"9611\" Name=\"Conway County (15)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 4, "delay_ms": 0.02, "direction": "rx"}
+{"data": "  <DEPT Index=\"57065\" TGroupId=\"9617\" Name=\"Craighead County (16) County Government\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 4, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <DEPT Index=\"57073\" TGroupId=\"9618\" Name=\"Craighead County (16) Jonesboro\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 4, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"57119\" TGroupId=\"9615\" Name=\"Craighead County (16) Public Safety\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 4, "delay_ms": 0.02, "direction": "rx"}
+{"data": "  <DEPT Index=\"57199\" TGroupId=\"25999\" Name=\"Craighead Electric Cooperative\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 4, "delay_ms": 0.019, "direction": "rx"}
+{"data": "  <DEPT Index=\"57203\" TGroupId=\"9620\" Name=\"Crawford County (17)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 4, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <DEPT Index=\"57209\" TGroupId=\"11167\" Name=\"Crittenden County (18)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 4, "delay_ms": 0.033, "direction": "rx"}
+{"data": "  <DEPT Index=\"57219\" TGroupId=\"13205\" Name=\"Cross County (19)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 4, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <DEPT Index=\"57223\" TGroupId=\"9621\" Name=\"Dallas County (20)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 4, "delay_ms": 0.022, "direction": "rx"}
+{"data": "  <DEPT Index=\"57227\" TGroupId=\"9622\" Name=\"Desha County (21)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 4, "delay_ms": 0.019, "direction": "rx"}
+{"data": "  <Footer No=\"4\" EOT=\"0\"/>", "datagram": 4, "delay_ms": 0.018, "direction": "rx"}
+{"data": "</GLT>", "datagram": 4, "delay_ms": 0.016, "direction": "rx"}
+{"data": "GLT,<XML>,", "datagram": 5, "delay_ms": 3.873, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 5, "delay_ms": 0.061, "direction": "rx"}
+{"data": "<GLT>", "datagram": 5, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"57231\" TGroupId=\"9623\" Name=\"Drew County (22)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 5, "delay_ms": 0.02, "direction": "rx"}
+{"data": "  <DEPT Index=\"57235\" TGroupId=\"9664\" Name=\"E.A.S.I. Ambulance\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 5, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"57245\" TGroupId=\"12103\" Name=\"Faulkner County (23)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 5, "delay_ms": 0.049, "direction": "rx"}
+{"data": "  <DEPT Index=\"57259\" TGroupId=\"11673\" Name=\"Federal Government\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 5, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <DEPT Index=\"57291\" TGroupId=\"9624\" Name=\"Franklin County (24)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 5, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <DEPT Index=\"57295\" TGroupId=\"19934\" Name=\"Fulton County (25)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 5, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <DEPT Index=\"57299\" TGroupId=\"9625\" Name=\"Garland County (26)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 5, "delay_ms": 0.02, "direction": "rx"}
+{"data": "  <DEPT Index=\"57333\" TGroupId=\"9626\" Name=\"Grant County (27)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 5, "delay_ms": 0.022, "direction": "rx"}
+{"data": "  <DEPT Index=\"57357\" TGroupId=\"12854\" Name=\"Greene County (28)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 5, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  <DEPT Index=\"57361\" TGroupId=\"11570\" Name=\"Hempstead County (29)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 5, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"57365\" TGroupId=\"9627\" Name=\"Hot Spring County (30)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 5, "delay_ms": 0.022, "direction": "rx"}
+{"data": "  <Footer No=\"5\" EOT=\"0\"/>", "datagram": 5, "delay_ms": 0.029, "direction": "rx"}
+{"data": "</GLT>", "datagram": 5, "delay_ms": 0.023, "direction": "rx"}
+{"data": "GLT,<XML>,", "datagram": 6, "delay_ms": 9.52, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 6, "delay_ms": 0.059, "direction": "rx"}
+{"data": "<GLT>", "datagram": 6, "delay_ms": 0.022, "direction": "rx"}
+{"data": "  <DEPT Index=\"57371\" TGroupId=\"17463\" Name=\"Howard County (31)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 6, "delay_ms": 0.019, "direction": "rx"}
+{"data": "  <DEPT Index=\"57375\" TGroupId=\"9628\" Name=\"Independence County (32)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 6, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <DEPT Index=\"57379\" TGroupId=\"9629\" Name=\"Izard County (33)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 6, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <DEPT Index=\"57383\" TGroupId=\"9630\" Name=\"Jackson County (34)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 6, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <DEPT Index=\"57387\" TGroupId=\"9635\" Name=\"Jefferson County (35) Government\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 6, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <DEPT Index=\"57401\" TGroupId=\"9632\" Name=\"Jefferson County (35) Pine Bluff\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 6, "delay_ms": 0.04, "direction": "rx"}
+{"data": "  <DEPT Index=\"57477\" TGroupId=\"9631\" Name=\"Jefferson County (35) Public Safety\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 6, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <DEPT Index=\"57555\" TGroupId=\"9636\" Name=\"Johnson County (36)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 6, "delay_ms": 0.028, "direction": "rx"}
+{"data": "  <DEPT Index=\"57559\" TGroupId=\"9637\" Name=\"Lafayette County (37)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 6, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  <DEPT Index=\"57563\" TGroupId=\"19944\" Name=\"Lawrence County (38)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 6, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <Footer No=\"6\" EOT=\"0\"/>", "datagram": 6, "delay_ms": 0.024, "direction": "rx"}
+{"data": "</GLT>", "datagram": 6, "delay_ms": 0.019, "direction": "rx"}
+{"data": "GLT,<XML>,", "datagram": 7, "delay_ms": 1.544, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 7, "delay_ms": 0.067, "direction": "rx"}
+{"data": "<GLT>", "datagram": 7, "delay_ms": 0.029, "direction": "rx"}
+{"data": "  <DEPT Index=\"57567\" TGroupId=\"11373\" Name=\"Lee County (39)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 7, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <DEPT Index=\"57571\" TGroupId=\"9638\" Name=\"Lincoln County (40)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 7, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <DEPT Index=\"57575\" TGroupId=\"9639\" Name=\"Little River County (41)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 7, "delay_ms": 0.033, "direction": "rx"}
+{"data": "  <DEPT Index=\"57579\" TGroupId=\"9640\" Name=\"Logan County (42)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 7, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <DEPT Index=\"57583\" TGroupId=\"9641\" Name=\"Lonoke County (43) Public Safety\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 7, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  <DEPT Index=\"57639\" TGroupId=\"12681\" Name=\"Madison County (44)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 7, "delay_ms": 0.02, "direction": "rx"}
+{"data": "  <DEPT Index=\"57643\" TGroupId=\"9645\" Name=\"Miller County (46)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 7, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"57677\" TGroupId=\"16069\" Name=\"Mississippi County (47)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 7, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <DEPT Index=\"57683\" TGroupId=\"9646\" Name=\"Monroe County (48)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 7, "delay_ms": 0.02, "direction": "rx"}
+{"data": "  <DEPT Index=\"57689\" TGroupId=\"9647\" Name=\"Montgomery County (49)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 7, "delay_ms": 0.022, "direction": "rx"}
+{"data": "  <DEPT Index=\"57693\" TGroupId=\"20010\" Name=\"National Weather Service (NWS)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 7, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <Footer No=\"7\" EOT=\"0\"/>", "datagram": 7, "delay_ms": 0.026, "direction": "rx"}
+{"data": "</GLT>", "datagram": 7, "delay_ms": 0.026, "direction": "rx"}
+{"data": "GLT,<XML>,", "datagram": 8, "delay_ms": 1.461, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 8, "delay_ms": 0.054, "direction": "rx"}
+{"data": "<GLT>", "datagram": 8, "delay_ms": 0.027, "direction": "rx"}
+{"data": "  <DEPT Index=\"57697\" TGroupId=\"15501\" Name=\"Nevada County (50)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 8, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <DEPT Index=\"57701\" TGroupId=\"20204\" Name=\"Newton County (51)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 8, "delay_ms": 0.051, "direction": "rx"}
+{"data": "  <DEPT Index=\"57705\" TGroupId=\"17486\" Name=\"Ouachita County (52)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 8, "delay_ms": 0.027, "direction": "rx"}
+{"data": "  <DEPT Index=\"57709\" TGroupId=\"9648\" Name=\"Perry County (53)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 8, "delay_ms": 0.041, "direction": "rx"}
+{"data": "  <DEPT Index=\"57713\" TGroupId=\"9649\" Name=\"Phillips County (54)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 8, "delay_ms": 0.03, "direction": "rx"}
+{"data": "  <DEPT Index=\"57717\" TGroupId=\"13477\" Name=\"Pike County (55)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 8, "delay_ms": 0.02, "direction": "rx"}
+{"data": "  <DEPT Index=\"57721\" TGroupId=\"14135\" Name=\"Poinsett County (56)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 8, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <DEPT Index=\"57727\" TGroupId=\"13478\" Name=\"Polk County (57)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 8, "delay_ms": 0.019, "direction": "rx"}
+{"data": "  <DEPT Index=\"57731\" TGroupId=\"9650\" Name=\"Pope County (58)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 8, "delay_ms": 0.019, "direction": "rx"}
+{"data": "  <DEPT Index=\"57739\" TGroupId=\"18373\" Name=\"Pope County (58) Russellville\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 8, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <DEPT Index=\"57765\" TGroupId=\"9651\" Name=\"Prairie County (59)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 8, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  <Footer No=\"8\" EOT=\"0\"/>", "datagram": 8, "delay_ms": 0.021, "direction": "rx"}
+{"data": "</GLT>", "datagram": 8, "delay_ms": 0.022, "direction": "rx"}
+{"data": "GLT,<XML>,", "datagram": 9, "delay_ms": 1.657, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 9, "delay_ms": 0.049, "direction": "rx"}
+{"data": "<GLT>", "datagram": 9, "delay_ms": 0.03, "direction": "rx"}
+{"data": "  <DEPT Index=\"57769\" TGroupId=\"18922\" Name=\"Pulaski County (60) Jacksonville\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 9, "delay_ms": 0.02, "direction": "rx"}
+{"data": "  <DEPT Index=\"57799\" TGroupId=\"9652\" Name=\"Pulaski County (60) Little Rock\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 9, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  <DEPT Index=\"57885\" TGroupId=\"19863\" Name=\"Pulaski County (60) North Little Rock\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 9, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <DEPT Index=\"57947\" TGroupId=\"18886\" Name=\"Pulaski County (60) Public Safety\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 9, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"58031\" TGroupId=\"20001\" Name=\"Pulaski County (60) Rock Region Metro\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 9, "delay_ms": 0.036, "direction": "rx"}
+{"data": "  <DEPT Index=\"58043\" TGroupId=\"17901\" Name=\"Randolph County (61)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 9, "delay_ms": 0.031, "direction": "rx"}
+{"data": "  <DEPT Index=\"58047\" TGroupId=\"9654\" Name=\"Saline County (63) Public Safety\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 9, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <DEPT Index=\"58103\" TGroupId=\"12084\" Name=\"Scott County (64)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 9, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"58107\" TGroupId=\"9655\" Name=\"Searcy County (65)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 9, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"58111\" TGroupId=\"16799\" Name=\"Sebastian County (66) Fort Smith\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 9, "delay_ms": 0.022, "direction": "rx"}
+{"data": "  <Footer No=\"9\" EOT=\"0\"/>", "datagram": 9, "delay_ms": 0.026, "direction": "rx"}
+{"data": "</GLT>", "datagram": 9, "delay_ms": 0.022, "direction": "rx"}
+{"data": "GLT,<XML>,", "datagram": 10, "delay_ms": 3.782, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 10, "delay_ms": 0.065, "direction": "rx"}
+{"data": "<GLT>", "datagram": 10, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"58151\" TGroupId=\"9656\" Name=\"Sebastian County (66) Government\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 10, "delay_ms": 0.034, "direction": "rx"}
+{"data": "  <DEPT Index=\"58155\" TGroupId=\"12594\" Name=\"Sebastian County (66) Public Safety\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 10, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  <DEPT Index=\"58219\" TGroupId=\"17760\" Name=\"Sevier County (67)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 10, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <DEPT Index=\"58223\" TGroupId=\"19945\" Name=\"Sharp County (68)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 10, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <DEPT Index=\"58227\" TGroupId=\"9653\" Name=\"St. Francis County (62)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 10, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <DEPT Index=\"58233\" TGroupId=\"9601\" Name=\"State Government\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 10, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"58257\" TGroupId=\"9589\" Name=\"State Police: Governor Security Detail\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 10, "delay_ms": 0.029, "direction": "rx"}
+{"data": "  <DEPT Index=\"58261\" TGroupId=\"9591\" Name=\"State Police: Radio Technicians\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 10, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"58269\" TGroupId=\"9590\" Name=\"State Police: Specialized Services\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 10, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"58275\" TGroupId=\"9577\" Name=\"State Police: Troop A - Little Rock\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 10, "delay_ms": 0.036, "direction": "rx"}
+{"data": "  <Footer No=\"10\" EOT=\"0\"/>", "datagram": 10, "delay_ms": 0.048, "direction": "rx"}
+{"data": "</GLT>", "datagram": 10, "delay_ms": 0.031, "direction": "rx"}
+{"data": "GLT,<XML>,", "datagram": 11, "delay_ms": 1.51, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 11, "delay_ms": 0.062, "direction": "rx"}
+{"data": "<GLT>", "datagram": 11, "delay_ms": 0.029, "direction": "rx"}
+{"data": "  <DEPT Index=\"58301\" TGroupId=\"9578\" Name=\"State Police: Troop B - Newport\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 11, "delay_ms": 0.029, "direction": "rx"}
+{"data": "  <DEPT Index=\"58321\" TGroupId=\"9579\" Name=\"State Police: Troop C - Jonesboro\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 11, "delay_ms": 0.032, "direction": "rx"}
+{"data": "  <DEPT Index=\"58341\" TGroupId=\"9580\" Name=\"State Police: Troop D - Forrest City\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 11, "delay_ms": 0.027, "direction": "rx"}
+{"data": "  <DEPT Index=\"58361\" TGroupId=\"9581\" Name=\"State Police: Troop E - Pine Bluff\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 11, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  <DEPT Index=\"58381\" TGroupId=\"9582\" Name=\"State Police: Troop F - Warren\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 11, "delay_ms": 0.036, "direction": "rx"}
+{"data": "  <DEPT Index=\"58401\" TGroupId=\"9583\" Name=\"State Police: Troop G - Hope\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 11, "delay_ms": 0.03, "direction": "rx"}
+{"data": "  <DEPT Index=\"58419\" TGroupId=\"9584\" Name=\"State Police: Troop H - Fort Smith\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 11, "delay_ms": 0.061, "direction": "rx"}
+{"data": "  <DEPT Index=\"58439\" TGroupId=\"9585\" Name=\"State Police: Troop I - Harrison\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 11, "delay_ms": 0.093, "direction": "rx"}
+{"data": "  <DEPT Index=\"58461\" TGroupId=\"9586\" Name=\"State Police: Troop J - Clarksville\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 11, "delay_ms": 0.048, "direction": "rx"}
+{"data": "  <DEPT Index=\"58481\" TGroupId=\"9587\" Name=\"State Police: Troop K - Hot Springs\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 11, "delay_ms": 0.045, "direction": "rx"}
+{"data": "  <Footer No=\"11\" EOT=\"0\"/>", "datagram": 11, "delay_ms": 0.047, "direction": "rx"}
+{"data": "</GLT>", "datagram": 11, "delay_ms": 0.057, "direction": "rx"}
+{"data": "GLT,<XML>,", "datagram": 12, "delay_ms": 1.355, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 12, "delay_ms": 0.071, "direction": "rx"}
+{"data": "<GLT>", "datagram": 12, "delay_ms": 0.022, "direction": "rx"}
+{"data": "  <DEPT Index=\"58501\" TGroupId=\"9588\" Name=\"State Police: Troop L - Lowell\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 12, "delay_ms": 0.019, "direction": "rx"}
+{"data": "  <DEPT Index=\"58519\" TGroupId=\"15978\" Name=\"State Trauma Center\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 12, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <DEPT Index=\"58535\" TGroupId=\"9573\" Name=\"Statewide Event\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 12, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <DEPT Index=\"58591\" TGroupId=\"9657\" Name=\"Stone County (69)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 12, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  <DEPT Index=\"58595\" TGroupId=\"9658\" Name=\"Union County (70)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 12, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  <DEPT Index=\"58601\" TGroupId=\"18641\" Name=\"Utilities\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 12, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <DEPT Index=\"58605\" TGroupId=\"9659\" Name=\"Van Buren County (71)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 12, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <DEPT Index=\"58609\" TGroupId=\"16633\" Name=\"Washington County (72)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 12, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <DEPT Index=\"58663\" TGroupId=\"9660\" Name=\"White County (73)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 12, "delay_ms": 0.022, "direction": "rx"}
+{"data": "  <DEPT Index=\"58671\" TGroupId=\"11362\" Name=\"Woodruff County (74)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 12, "delay_ms": 0.018, "direction": "rx"}
+{"data": "  <DEPT Index=\"58675\" TGroupId=\"9661\" Name=\"Yell County (75)\" Avoid=\"Off\" Q_Key=\"None\" />", "datagram": 12, "delay_ms": 0.04, "direction": "rx"}
+{"data": "  <Footer No=\"12\" EOT=\"1\"/>", "datagram": 12, "delay_ms": 0.038, "direction": "rx"}
+{"data": "</GLT>", "datagram": 12, "delay_ms": 0.022, "direction": "rx"}
+{"connected": false, "delay_ms": 422.855, "direction": "connection"}

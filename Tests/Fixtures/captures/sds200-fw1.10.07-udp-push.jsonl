@@ -1,0 +1,157 @@
+{"created_at": "2026-12-16T03:55:38Z", "endpoint": "udp://192.168.3.1:50536", "schema": "sds200.capture", "version": 1}
+{"connected": true, "delay_ms": 3.189, "direction": "connection"}
+{"data": "PSI,500", "delay_ms": 0.064, "direction": "tx"}
+{"data": "PSI,OK", "datagram": 1, "delay_ms": 6.896, "direction": "rx"}
+{"data": "PSI,<XML>,", "datagram": 2, "delay_ms": 28.534, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 2, "delay_ms": 0.109, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "datagram": 2, "delay_ms": 0.033, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "datagram": 2, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"55453\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "datagram": 2, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <Department Name=\"Benton County (04) - Rogers\" Index=\"56813\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "datagram": 2, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <TGID Name=\"Rogers Fire Ch. A - Main\" Index=\"56817\" Avoid=\"Off\" TGID=\"TGID:2952\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Fire Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "datagram": 2, "delay_ms": 0.029, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:3\" U_Id=\"UID:3\" />", "datagram": 2, "delay_ms": 0.027, "direction": "rx"}
+{"data": "  <Site Name=\"Benton County Simulcast\" Index=\"55487\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "datagram": 2, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 769.956250MHz\" IFX=\"Off\" SAS=\"NAC 186h\" SAD=\"None\" />", "datagram": 2, "delay_ms": 0.022, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "datagram": 2, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"4\" SQL=\"9\" Sig=\"5\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"None\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-94\" />", "datagram": 2, "delay_ms": 0.019, "direction": "rx"}
+{"data": "  <ViewDescription>", "datagram": 2, "delay_ms": 0.054, "direction": "rx"}
+{"data": "  </ViewDescription>", "datagram": 2, "delay_ms": 0.045, "direction": "rx"}
+{"data": "</ScannerInfo>", "datagram": 2, "delay_ms": 0.02, "direction": "rx"}
+{"data": "PSI,<XML>,", "datagram": 3, "delay_ms": 530.846, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 3, "delay_ms": 0.088, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "datagram": 3, "delay_ms": 0.031, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "datagram": 3, "delay_ms": 0.029, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"55453\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "datagram": 3, "delay_ms": 0.031, "direction": "rx"}
+{"data": "  <Department Name=\"Benton County (04) - Rogers\" Index=\"56813\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "datagram": 3, "delay_ms": 0.029, "direction": "rx"}
+{"data": "  <TGID Name=\"Rogers Fire Ch. A - Main\" Index=\"56817\" Avoid=\"Off\" TGID=\"TGID:2952\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Fire Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "datagram": 3, "delay_ms": 0.022, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:3\" U_Id=\"UID:3\" />", "datagram": 3, "delay_ms": 0.028, "direction": "rx"}
+{"data": "  <Site Name=\"Benton County Simulcast\" Index=\"55487\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "datagram": 3, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 769.956250MHz\" IFX=\"Off\" SAS=\"NAC 186h\" SAD=\"None\" />", "datagram": 3, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "datagram": 3, "delay_ms": 0.033, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"4\" SQL=\"9\" Sig=\"5\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"Link\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-94\" />", "datagram": 3, "delay_ms": 0.038, "direction": "rx"}
+{"data": "  <ViewDescription>", "datagram": 3, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  </ViewDescription>", "datagram": 3, "delay_ms": 0.018, "direction": "rx"}
+{"data": "</ScannerInfo>", "datagram": 3, "delay_ms": 0.018, "direction": "rx"}
+{"data": "PSI,<XML>,", "datagram": 4, "delay_ms": 519.689, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 4, "delay_ms": 0.064, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "datagram": 4, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "datagram": 4, "delay_ms": 0.034, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"55453\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "datagram": 4, "delay_ms": 0.025, "direction": "rx"}
+{"data": "  <Department Name=\"Benton County (04) - Rogers\" Index=\"56813\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "datagram": 4, "delay_ms": 0.03, "direction": "rx"}
+{"data": "  <TGID Name=\"Rogers Fire Ch. A - Main\" Index=\"56817\" Avoid=\"Off\" TGID=\"TGID:2952\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Fire Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "datagram": 4, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:3\" U_Id=\"UID:3\" />", "datagram": 4, "delay_ms": 0.028, "direction": "rx"}
+{"data": "  <Site Name=\"Benton County Simulcast\" Index=\"55487\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "datagram": 4, "delay_ms": 0.019, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 769.956250MHz\" IFX=\"Off\" SAS=\"NAC 186h\" SAD=\"None\" />", "datagram": 4, "delay_ms": 0.02, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "datagram": 4, "delay_ms": 0.018, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"4\" SQL=\"9\" Sig=\"5\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"Link\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-94\" />", "datagram": 4, "delay_ms": 0.02, "direction": "rx"}
+{"data": "  <ViewDescription>", "datagram": 4, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  </ViewDescription>", "datagram": 4, "delay_ms": 0.017, "direction": "rx"}
+{"data": "</ScannerInfo>", "datagram": 4, "delay_ms": 0.015, "direction": "rx"}
+{"data": "PSI,<XML>,", "datagram": 5, "delay_ms": 529.951, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 5, "delay_ms": 0.186, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "datagram": 5, "delay_ms": 0.096, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "datagram": 5, "delay_ms": 0.092, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"55453\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "datagram": 5, "delay_ms": 0.109, "direction": "rx"}
+{"data": "  <Department Name=\"Benton County (04) - Rogers\" Index=\"56813\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "datagram": 5, "delay_ms": 0.257, "direction": "rx"}
+{"data": "  <TGID Name=\"Rogers Fire Ch. A - Main\" Index=\"56817\" Avoid=\"Off\" TGID=\"TGID:2952\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Fire Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "datagram": 5, "delay_ms": 0.175, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:3\" U_Id=\"UID:3\" />", "datagram": 5, "delay_ms": 0.146, "direction": "rx"}
+{"data": "  <Site Name=\"Benton County Simulcast\" Index=\"55487\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "datagram": 5, "delay_ms": 0.086, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 769.956250MHz\" IFX=\"Off\" SAS=\"NAC 186h\" SAD=\"None\" />", "datagram": 5, "delay_ms": 0.189, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "datagram": 5, "delay_ms": 0.099, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"4\" SQL=\"9\" Sig=\"5\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"Link\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-94\" />", "datagram": 5, "delay_ms": 0.09, "direction": "rx"}
+{"data": "  <ViewDescription>", "datagram": 5, "delay_ms": 0.109, "direction": "rx"}
+{"data": "  </ViewDescription>", "datagram": 5, "delay_ms": 0.086, "direction": "rx"}
+{"data": "</ScannerInfo>", "datagram": 5, "delay_ms": 0.086, "direction": "rx"}
+{"data": "PSI,<XML>,", "datagram": 6, "delay_ms": 534.189, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 6, "delay_ms": 0.188, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "datagram": 6, "delay_ms": 0.071, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "datagram": 6, "delay_ms": 0.055, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"55453\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "datagram": 6, "delay_ms": 0.065, "direction": "rx"}
+{"data": "  <Department Name=\"Benton County (04) - Rogers\" Index=\"56813\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "datagram": 6, "delay_ms": 0.062, "direction": "rx"}
+{"data": "  <TGID Name=\"Rogers Fire Ch. A - Main\" Index=\"56817\" Avoid=\"Off\" TGID=\"TGID:2952\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Fire Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "datagram": 6, "delay_ms": 0.054, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:3\" U_Id=\"UID:3\" />", "datagram": 6, "delay_ms": 0.073, "direction": "rx"}
+{"data": "  <Site Name=\"Benton County Simulcast\" Index=\"55487\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "datagram": 6, "delay_ms": 0.054, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 769.956250MHz\" IFX=\"Off\" SAS=\"NAC 186h\" SAD=\"None\" />", "datagram": 6, "delay_ms": 0.099, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "datagram": 6, "delay_ms": 0.434, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"4\" SQL=\"9\" Sig=\"5\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"None\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-95\" />", "datagram": 6, "delay_ms": 0.442, "direction": "rx"}
+{"data": "  <ViewDescription>", "datagram": 6, "delay_ms": 0.142, "direction": "rx"}
+{"data": "  </ViewDescription>", "datagram": 6, "delay_ms": 0.061, "direction": "rx"}
+{"data": "</ScannerInfo>", "datagram": 6, "delay_ms": 0.052, "direction": "rx"}
+{"data": "PSI,<XML>,", "datagram": 7, "delay_ms": 528.316, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 7, "delay_ms": 0.236, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "datagram": 7, "delay_ms": 0.127, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "datagram": 7, "delay_ms": 0.227, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"55453\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "datagram": 7, "delay_ms": 0.124, "direction": "rx"}
+{"data": "  <Department Name=\"Benton County (04) - Rogers\" Index=\"56813\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "datagram": 7, "delay_ms": 0.115, "direction": "rx"}
+{"data": "  <TGID Name=\"Rogers Fire Ch. A - Main\" Index=\"56817\" Avoid=\"Off\" TGID=\"TGID:2952\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Fire Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "datagram": 7, "delay_ms": 0.072, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:3\" U_Id=\"UID:3\" />", "datagram": 7, "delay_ms": 0.102, "direction": "rx"}
+{"data": "  <Site Name=\"Benton County Simulcast\" Index=\"55487\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "datagram": 7, "delay_ms": 0.063, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 769.956250MHz\" IFX=\"Off\" SAS=\"NAC 186h\" SAD=\"None\" />", "datagram": 7, "delay_ms": 0.132, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "datagram": 7, "delay_ms": 0.128, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"4\" SQL=\"9\" Sig=\"5\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-95\" />", "datagram": 7, "delay_ms": 0.124, "direction": "rx"}
+{"data": "  <ViewDescription>", "datagram": 7, "delay_ms": 0.146, "direction": "rx"}
+{"data": "  </ViewDescription>", "datagram": 7, "delay_ms": 0.113, "direction": "rx"}
+{"data": "</ScannerInfo>", "datagram": 7, "delay_ms": 0.112, "direction": "rx"}
+{"data": "PSI,<XML>,", "datagram": 8, "delay_ms": 540.088, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 8, "delay_ms": 0.261, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "datagram": 8, "delay_ms": 0.177, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "datagram": 8, "delay_ms": 0.127, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"55453\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "datagram": 8, "delay_ms": 0.294, "direction": "rx"}
+{"data": "  <Department Name=\"Benton County (04) - Rogers\" Index=\"56813\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "datagram": 8, "delay_ms": 0.177, "direction": "rx"}
+{"data": "  <TGID Name=\"Rogers Fire Ch. A - Main\" Index=\"56817\" Avoid=\"Off\" TGID=\"TGID:2952\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Fire Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "datagram": 8, "delay_ms": 0.144, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:3\" U_Id=\"UID:3\" />", "datagram": 8, "delay_ms": 0.157, "direction": "rx"}
+{"data": "  <Site Name=\"Benton County Simulcast\" Index=\"55487\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "datagram": 8, "delay_ms": 0.121, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 769.956250MHz\" IFX=\"Off\" SAS=\"NAC 186h\" SAD=\"None\" />", "datagram": 8, "delay_ms": 0.145, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "datagram": 8, "delay_ms": 0.254, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"4\" SQL=\"9\" Sig=\"5\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-95\" />", "datagram": 8, "delay_ms": 0.143, "direction": "rx"}
+{"data": "  <ViewDescription>", "datagram": 8, "delay_ms": 0.382, "direction": "rx"}
+{"data": "  </ViewDescription>", "datagram": 8, "delay_ms": 0.137, "direction": "rx"}
+{"data": "</ScannerInfo>", "datagram": 8, "delay_ms": 0.12, "direction": "rx"}
+{"data": "PSI,<XML>,", "datagram": 9, "delay_ms": 541.529, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 9, "delay_ms": 0.165, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "datagram": 9, "delay_ms": 0.076, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "datagram": 9, "delay_ms": 0.113, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"55453\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "datagram": 9, "delay_ms": 0.079, "direction": "rx"}
+{"data": "  <Department Name=\"Benton County (04) - Rogers\" Index=\"56813\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "datagram": 9, "delay_ms": 0.082, "direction": "rx"}
+{"data": "  <TGID Name=\"Rogers Fire Ch. A - Main\" Index=\"56817\" Avoid=\"Off\" TGID=\"TGID:2952\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Fire Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "datagram": 9, "delay_ms": 0.085, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:2\" U_Id=\"UID:2\" />", "datagram": 9, "delay_ms": 0.08, "direction": "rx"}
+{"data": "  <Site Name=\"Benton County Simulcast\" Index=\"55487\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "datagram": 9, "delay_ms": 0.079, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 769.956250MHz\" IFX=\"Off\" SAS=\"NAC 186h\" SAD=\"None\" />", "datagram": 9, "delay_ms": 0.077, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "datagram": 9, "delay_ms": 0.069, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"4\" SQL=\"9\" Sig=\"4\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-97\" />", "datagram": 9, "delay_ms": 0.068, "direction": "rx"}
+{"data": "  <ViewDescription>", "datagram": 9, "delay_ms": 0.092, "direction": "rx"}
+{"data": "  </ViewDescription>", "datagram": 9, "delay_ms": 0.078, "direction": "rx"}
+{"data": "</ScannerInfo>", "datagram": 9, "delay_ms": 0.073, "direction": "rx"}
+{"data": "PSI,<XML>,", "datagram": 10, "delay_ms": 528.736, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 10, "delay_ms": 0.212, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "datagram": 10, "delay_ms": 0.129, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "datagram": 10, "delay_ms": 0.129, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"55453\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "datagram": 10, "delay_ms": 0.066, "direction": "rx"}
+{"data": "  <Department Name=\"Benton County (04) - Rogers\" Index=\"56813\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "datagram": 10, "delay_ms": 0.072, "direction": "rx"}
+{"data": "  <TGID Name=\"Rogers Fire Ch. A - Main\" Index=\"56817\" Avoid=\"Off\" TGID=\"TGID:2952\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Fire Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "datagram": 10, "delay_ms": 0.076, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:2\" U_Id=\"UID:2\" />", "datagram": 10, "delay_ms": 0.076, "direction": "rx"}
+{"data": "  <Site Name=\"Benton County Simulcast\" Index=\"55487\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "datagram": 10, "delay_ms": 0.062, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 769.956250MHz\" IFX=\"Off\" SAS=\"NAC 186h\" SAD=\"None\" />", "datagram": 10, "delay_ms": 0.066, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "datagram": 10, "delay_ms": 0.064, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"4\" SQL=\"9\" Sig=\"4\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-97\" />", "datagram": 10, "delay_ms": 0.06, "direction": "rx"}
+{"data": "  <ViewDescription>", "datagram": 10, "delay_ms": 0.071, "direction": "rx"}
+{"data": "  </ViewDescription>", "datagram": 10, "delay_ms": 0.057, "direction": "rx"}
+{"data": "</ScannerInfo>", "datagram": 10, "delay_ms": 0.078, "direction": "rx"}
+{"data": "PSI,<XML>,", "datagram": 11, "delay_ms": 530.273, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 11, "delay_ms": 0.268, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "datagram": 11, "delay_ms": 0.065, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "datagram": 11, "delay_ms": 0.058, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"55453\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "datagram": 11, "delay_ms": 0.171, "direction": "rx"}
+{"data": "  <Department Name=\"Benton County (04) - Rogers\" Index=\"56813\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "datagram": 11, "delay_ms": 0.123, "direction": "rx"}
+{"data": "  <TGID Name=\"Rogers Fire Ch. A - Main\" Index=\"56817\" Avoid=\"Off\" TGID=\"TGID:2952\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Fire Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "datagram": 11, "delay_ms": 0.076, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:2\" U_Id=\"UID:2\" />", "datagram": 11, "delay_ms": 0.091, "direction": "rx"}
+{"data": "  <Site Name=\"Benton County Simulcast\" Index=\"55487\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "datagram": 11, "delay_ms": 0.06, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 769.956250MHz\" IFX=\"Off\" SAS=\"NAC 186h\" SAD=\"None\" />", "datagram": 11, "delay_ms": 0.065, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "datagram": 11, "delay_ms": 0.065, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"4\" SQL=\"9\" Sig=\"4\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-97\" />", "datagram": 11, "delay_ms": 0.06, "direction": "rx"}
+{"data": "  <ViewDescription>", "datagram": 11, "delay_ms": 0.11, "direction": "rx"}
+{"data": "  </ViewDescription>", "datagram": 11, "delay_ms": 0.102, "direction": "rx"}
+{"data": "</ScannerInfo>", "datagram": 11, "delay_ms": 0.163, "direction": "rx"}
+{"data": "PSI,0", "delay_ms": 213.16, "direction": "tx"}
+{"data": "PSI,OK", "datagram": 12, "delay_ms": 6.355, "direction": "rx"}
+{"connected": false, "delay_ms": 420.674, "direction": "connection"}

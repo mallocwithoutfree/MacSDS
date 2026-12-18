@@ -1,0 +1,19 @@
+{"created_at": "2026-12-16T03:55:36Z", "endpoint": "udp://192.168.3.1:50536", "schema": "sds200.capture", "version": 1}
+{"connected": true, "delay_ms": 3.265, "direction": "connection"}
+{"data": "GSI", "delay_ms": 0.084, "direction": "tx"}
+{"data": "GSI,<XML>,", "datagram": 1, "delay_ms": 30.432, "direction": "rx"}
+{"data": "<?xml version=\"1.0\" encoding=\"utf-8\"?>", "datagram": 1, "delay_ms": 0.086, "direction": "rx"}
+{"data": "<ScannerInfo Mode=\"Trunk Scan\" V_Screen=\"trunk_scan\">", "datagram": 1, "delay_ms": 0.027, "direction": "rx"}
+{"data": "  <MonitorList Name=\"Full Database\" Index=\"4294967295\" ListType=\"FullDb\" Q_Key=\"None\" N_Tag=\"None\" DB_Counter=\"0\" />", "datagram": 1, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <System Name=\"Arkansas Wireless Information Network (AWIN)\" Index=\"55453\" Avoid=\"Off\" SystemType=\"P25 Trunk\" Q_Key=\"None\" N_Tag=\"None\" Hold=\"Off\" />", "datagram": 1, "delay_ms": 0.032, "direction": "rx"}
+{"data": "  <Department Name=\"Benton County (04) - Rogers\" Index=\"56813\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" />", "datagram": 1, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <TGID Name=\"Rogers Fire Ch. A - Main\" Index=\"56817\" Avoid=\"Off\" TGID=\"TGID:2952\" SetSlot=\"Slot Any\" RecSlot=\"Slot None\" N_Tag=\"None\" Hold=\"Off\" SvcType=\"Fire Dispatch\" P_Ch=\"Off\" LVL=\"0\" />", "datagram": 1, "delay_ms": 0.026, "direction": "rx"}
+{"data": "  <UnitID Name=\"UID:2\" U_Id=\"UID:2\" />", "datagram": 1, "delay_ms": 0.029, "direction": "rx"}
+{"data": "  <Site Name=\"Benton County Simulcast\" Index=\"55487\" Avoid=\"Off\" Q_Key=\"None\" Hold=\"Off\" Mod=\"NFM\" />", "datagram": 1, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <SiteFrequency Freq=\" 769.956250MHz\" IFX=\"Off\" SAS=\"NAC 186h\" SAD=\"None\" />", "datagram": 1, "delay_ms": 0.023, "direction": "rx"}
+{"data": "  <DualWatch PRI=\"Off\" CC=\"Off\" WX=\"Off\" />", "datagram": 1, "delay_ms": 0.021, "direction": "rx"}
+{"data": "  <Property F=\"Off\" VOL=\"4\" SQL=\"9\" Sig=\"5\" Att=\"Off\" Rec=\"Off\" KeyLock=\"Off\" P25Status=\"P25\" Mute=\"Unmute\" Backlight=\"100\" A_Led=\"Off\" Dir=\"Up\" Rssi=\"-94\" />", "datagram": 1, "delay_ms": 0.02, "direction": "rx"}
+{"data": "  <ViewDescription>", "datagram": 1, "delay_ms": 0.024, "direction": "rx"}
+{"data": "  </ViewDescription>", "datagram": 1, "delay_ms": 0.018, "direction": "rx"}
+{"data": "</ScannerInfo>", "datagram": 1, "delay_ms": 0.023, "direction": "rx"}
+{"connected": false, "delay_ms": 446.958, "direction": "connection"}

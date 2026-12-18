@@ -11,6 +11,9 @@ repo=$(git rev-parse --show-toplevel)
 cd "$repo"
 version=$(sed -n 's/^ *MARKETING_VERSION: *"\{0,1\}\([0-9.]*\)"\{0,1\}.*/\1/p' App/project.yml | head -1)
 token=$(gh auth token --user mallocwithoutfree)
+# Author and co-author as in this repo (no address is written into the script itself).
+email=$(git config --local --get user.email)
+coauthor=$(git log -1 --format='%(trailers:key=Co-Authored-By)' main)
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 
@@ -25,7 +28,7 @@ find . -path ./.git -prune -o -name CLAUDE.md -print | xargs rm -f
 bad=$(grep -rIEoh --exclude-dir=.git --exclude=publish-public.sh \
     -e '[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z.]{2,}' -e '/Users/[^ "]*' \
     -e '[0-9]{5}-[0-9]{9}-[0-9A-F]{3}' . |
-    sort -u | grep -vxE '00000-000000000-000|12345-123456789-1AB|noreply@anthropic\.com' || true)
+    sort -u | grep -vxE '00000-000000000-000|12345-123456789-1AB' || true)
 if [ -n "$bad" ]; then
     echo "refused: the tree holds a mail address, a home path or a serial number:" >&2
     echo "$bad" >&2
@@ -38,10 +41,10 @@ if git diff --cached --quiet; then
     exit 0
 fi
 git diff --cached --stat | tail -1
-git -c user.name=mallocwithoutfree -c user.email=65737617+mallocwithoutfree@users.noreply.github.com \
+git -c user.name=mallocwithoutfree -c "user.email=$email" \
     -c commit.gpgsign=false commit -q -m "MacSDS $version, $(date +%Y-%m-%d)
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+$coauthor"
 git -c credential.helper= \
     -c "credential.helper=!f() { test \"\$1\" = get && echo username=mallocwithoutfree && echo password=$token; }; f" \
     push -q origin main

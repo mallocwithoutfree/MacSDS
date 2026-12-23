@@ -5,6 +5,12 @@ import SDSCore
 
 /// SDS200 network audio, for the live screen. Separate from `ScannerModel`'s control connection:
 /// starting, failing or stopping audio never touches control.
+///
+/// Keeps a single RTSP TCP connection open for the duration of the scanner connection: clicking Stop
+/// finalizes any active recording and silences local playback without closing port 554, because
+/// SDS200 firmware 1.26.01 kills its RTSP server after the first TCP connection closes (even after
+/// a bare `OPTIONS` and a 5-second wait, with FIN or RST). `shutdown()` sends `TEARDOWN` on
+/// scanner disconnect or app quit.
 @MainActor
 @Observable
 final class AudioModel {
@@ -44,6 +50,8 @@ final class AudioModel {
     }
 
     private(set) var phase: Phase = .off
+    private(set) var isStopping = false
+    private(set) var isSessionKeptAlive = false
     private(set) var statistics = NetworkAudioSession.Statistics()
     private(set) var isRecording = false
     private(set) var recordingURL: URL?
@@ -61,6 +69,8 @@ final class AudioModel {
     }
 
     private var session: NetworkAudioSession?
+    private var sessionHost: String?
+    private var stoppingTask: Task<Void, Never>?
     private var watcher: Task<Void, Never>?
     private var poller: Task<Void, Never>?
 
@@ -72,18 +82,45 @@ final class AudioModel {
     }
 
     func start(host: String) async {
-        await stop()
+        // If we already have a live RTSP session for this host, resume playback locally instead
+        // of closing and reopening port 554.
+        if let session, sessionHost == host, isSessionKeptAlive {
+            applyVolume()
+            await session.resumePlayback()
+            let state = await session.state
+            switch state {
+            case .noPackets: phase = .noPackets
+            case .playing: phase = .playing
+            default: phase = .playing
+            }
+            return
+        }
+
+        await shutdown()
+        guard !isStopping, self.session == nil else { return }
         let session = NetworkAudioSession(host: host)
         self.session = session
+        self.sessionHost = host
+        self.isSessionKeptAlive = false
         phase = .starting
         applyVolume()
         watcher = Task { [weak self] in
             for await state in session.states {
                 guard let self, self.session === session else { return }
                 switch state {
-                case .playing: self.phase = .playing
-                case .noPackets: self.phase = .noPackets
-                case let .stopped(reason): self.phase = reason.map { .failed($0) } ?? .off
+                case .playing:
+                    self.isSessionKeptAlive = true
+                    if self.phase != .off { self.phase = .playing }
+                case .noPackets:
+                    self.isSessionKeptAlive = true
+                    if self.phase != .off { self.phase = .noPackets }
+                case let .stopped(reason):
+                    self.isSessionKeptAlive = false
+                    self.session = nil
+                    self.sessionHost = nil
+                    self.isRecording = false
+                    self.recordingURL = nil
+                    self.phase = reason.map { .failed(Self.describeFailure($0)) } ?? .off
                 case .idle, .starting: break
                 }
             }
@@ -110,7 +147,12 @@ final class AudioModel {
         do {
             try await session.start()
         } catch {
-            if self.session === session { phase = .failed("\(error)") }
+            if self.session === session {
+                self.session = nil
+                self.sessionHost = nil
+                self.isSessionKeptAlive = false
+                phase = .failed(Self.describeFailure("\(error)"))
+            }
         }
     }
 
@@ -146,22 +188,58 @@ final class AudioModel {
         }
     }
 
+    /// Stops recording and silences local playback without closing the scanner's RTSP socket.
     func stop() async {
         guard let session else { return }
-        if let finished = await session.stopRecording() {
-            lastRecordingURL = finished
+        if isSessionKeptAlive {
+            if let finished = await session.pausePlayback() {
+                lastRecordingURL = finished
+            }
+            isRecording = false
+            recordingURL = nil
+            phase = .off
+            return
         }
-        isRecording = false
-        recordingURL = nil
-        self.session = nil
+        await shutdown()
+    }
+
+    /// Tears down the RTSP session and closes TCP port 554. Called on scanner disconnect or app quit.
+    func shutdown() async {
+        if let existing = stoppingTask {
+            await existing.value
+            return
+        }
+        guard let session else { return }
+        isStopping = true
+        isSessionKeptAlive = false
         watcher?.cancel()
         poller?.cancel()
-        await session.stop()
-        phase = .off
+        self.session = nil
+        self.sessionHost = nil
+        let task = Task { @MainActor in
+            if let finished = await session.stopRecording() {
+                self.lastRecordingURL = finished
+            }
+            self.isRecording = false
+            self.recordingURL = nil
+            await session.stop()
+            self.phase = .off
+            self.isStopping = false
+            self.stoppingTask = nil
+        }
+        stoppingTask = task
+        await task.value
     }
 
     private func applyVolume() {
         let level = Float(isMuted ? 0 : volume)
         if let session { Task { await session.setVolume(level) } }
+    }
+
+    private static func describeFailure(_ raw: String) -> String {
+        if raw.contains("Connection refused") || raw.contains("rawValue: 61") {
+            return "The scanner's audio server refused the connection. On SDS200 firmware 1.26.01, port 554 stops accepting connections after the first RTSP socket closes — power-cycle the scanner to reset it."
+        }
+        return raw
     }
 }

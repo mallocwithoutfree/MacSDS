@@ -68,4 +68,19 @@ struct StatusPushKeeperTests {
         #expect(keeper.due(at: at(2.9)) == nil)
         #expect(keeper.due(at: at(3)) == .quiet)
     }
+
+    @Test("Without a renew schedule, steady pushes are never re-requested")
+    func noRenewSchedule() {
+        var keeper = StatusPushKeeper(renewEvery: nil, quietLimit: .seconds(3))
+        keeper.requested(at: at(0))
+        var t = 0.04
+        while t < 600 {
+            keeper.pushed(at: at(t))
+            #expect(keeper.due(at: at(t + 0.5)) == nil)
+            t += 0.525
+        }
+        let last = t - 0.525
+        #expect(keeper.due(at: at(last + 2.5)) == nil)
+        #expect(keeper.due(at: at(last + 3.0)) == .quiet)
+    }
 }

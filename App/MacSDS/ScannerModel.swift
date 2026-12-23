@@ -121,7 +121,15 @@ final class ScannerModel {
             apply(try await connection.status())
             try await connection.startStatusPush(intervalMS: Self.pushIntervalMS)
             guard self.connection === connection else { return }
-            pushKeeper = StatusPushKeeper()
+            // The SDS100 (USB) stops PSI pushes on its own after ~3 min; the SDS200 (UDP) does not
+            // need periodic renewals while pushes are already flowing.
+            let renewEvery: Duration?
+            if case .usb = endpoint {
+                renewEvery = .seconds(60)
+            } else {
+                renewEvery = nil
+            }
+            pushKeeper = StatusPushKeeper(renewEvery: renewEvery, quietLimit: .seconds(3))
             pushKeeper.requested(at: .now)
             keepPushesComing(from: connection)
             phase = .connected
@@ -134,7 +142,7 @@ final class ScannerModel {
     }
 
     func disconnect() async {
-        await audio.stop()
+        await audio.shutdown()
         keepalive?.cancel()
         keepalive = nil
         guard let connection else { return }
@@ -154,8 +162,15 @@ final class ScannerModel {
                 guard let self, self.connection === connection else { return }
                 switch event {
                 case let .document(reply) where reply.token == "PSI":
-                    self.pushKeeper.pushed(at: .now)
-                    if let status = try? ScannerStatus(reply) { self.apply(status) }
+                    do {
+                        let status = try ScannerStatus(reply)
+                        self.pushKeeper.pushed(at: .now)
+                        self.apply(status)
+                    } catch {
+                        self.errorMessage = "Could not parse status update: \(error)"
+                    }
+                case let .malformed(detail):
+                    self.errorMessage = "Malformed scanner data: \(detail)"
                 case let .disconnected(reason):
                     self.keepalive?.cancel()
                     self.keepalive = nil
@@ -169,19 +184,34 @@ final class ScannerModel {
         }
     }
 
-    /// Asks for the pushes again on `pushKeeper`'s schedule, and at once when they stop.
+    /// Asks for the pushes again on `pushKeeper`'s schedule, and when they stop.
     private func keepPushesComing(from connection: ScannerConnection) {
         keepalive?.cancel()
         keepalive = Task { [weak self] in
+            var consecutiveFailures = 0
             while !Task.isCancelled {
                 try? await Task.sleep(for: .milliseconds(500))
                 guard let self, self.connection === connection, !Task.isCancelled else { return }
                 let now = ContinuousClock.now
                 guard let reason = self.pushKeeper.due(at: now) else { continue }
                 self.pushKeeper.requested(at: now, for: reason)
-                // A failure here is the connection's business: a lost link ends it with .disconnected,
-                // and a timeout is retried at the next due time.
-                try? await connection.startStatusPush(intervalMS: Self.pushIntervalMS)
+                do {
+                    try await connection.startStatusPush(intervalMS: Self.pushIntervalMS)
+                    if consecutiveFailures > 0 {
+                        consecutiveFailures = 0
+                        if self.errorMessage?.hasPrefix("Status updates stalled:") == true {
+                            self.errorMessage = nil
+                        }
+                    }
+                } catch {
+                    consecutiveFailures += 1
+                    self.errorMessage = "Status updates stalled: \(error)"
+                    // Back off when the scanner stops answering so we don't hammer a wedged port.
+                    if consecutiveFailures >= 2 {
+                        let backoff = min(30, 5 * consecutiveFailures)
+                        try? await Task.sleep(for: .seconds(backoff))
+                    }
+                }
             }
         }
     }

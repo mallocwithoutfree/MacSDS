@@ -15,7 +15,7 @@ public struct StatusPushKeeper: Sendable, Equatable {
         case quiet
     }
 
-    public var renewEvery: Duration
+    public var renewEvery: Duration?
     public var quietLimit: Duration
     public private(set) var lastRequest: ContinuousClock.Instant?
     public private(set) var lastPush: ContinuousClock.Instant?
@@ -23,10 +23,10 @@ public struct StatusPushKeeper: Sendable, Equatable {
     public private(set) var quietRequests = 0
 
     /// - Parameters:
-    ///   - renewEvery: well inside the SDS100's three minutes.
+    ///   - renewEvery: well inside the SDS100's three minutes, or nil to only re-ask when pushes stop.
     ///   - quietLimit: pushes come every ~525 ms at `PSI,500`; three seconds is six missed pushes.
-    public init(renewEvery: Duration = .seconds(60), quietLimit: Duration = .seconds(3)) {
-        precondition(renewEvery > .zero && quietLimit > .zero)
+    public init(renewEvery: Duration? = .seconds(60), quietLimit: Duration = .seconds(3)) {
+        precondition((renewEvery.map { $0 > .zero } ?? true) && quietLimit > .zero)
         self.renewEvery = renewEvery
         self.quietLimit = quietLimit
     }
@@ -43,7 +43,7 @@ public struct StatusPushKeeper: Sendable, Equatable {
     /// pushes is the caller's job.
     public func due(at now: ContinuousClock.Instant) -> Reason? {
         guard let lastRequest else { return nil }
-        if now - lastRequest >= renewEvery { return .renew }
+        if let renewEvery, now - lastRequest >= renewEvery { return .renew }
         let lastSign = max(lastRequest, lastPush ?? lastRequest)
         if now - lastSign >= quietLimit { return .quiet }
         return nil

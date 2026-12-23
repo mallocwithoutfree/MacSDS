@@ -176,52 +176,65 @@ private struct DisplayView: View {
     private var isOpen: Bool { status?.property.isAudioOpen == true }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            HStack {
-                Text(status?.mode ?? "—").font(.caption.weight(.semibold)).textCase(.uppercase)
-                if let list = status?.monitorList?.name { Text("· \(list)").font(.caption) }
-                Spacer()
-                SignalBars(level: status?.property.signal ?? 0)
-                if let rssi = status?.property.rssi { Text("\(rssi) dBm").font(.caption.monospacedDigit()) }
-                Text(isOpen ? "RX" : "IDLE")
-                    .font(.caption.weight(.bold))
-                    .padding(.horizontal, 6).padding(.vertical, 2)
-                    .background(isOpen ? Color.green : Color.white.opacity(0.15), in: Capsule())
-                    .foregroundStyle(isOpen ? Color.black : Color.white.opacity(0.7))
-            }
-            .foregroundStyle(.white.opacity(0.75))
+        TimelineView(.periodic(from: .now, by: 1)) { context in
+            let staleSeconds = lastUpdate.map { max(0, Int(context.date.timeIntervalSince($0))) } ?? 0
+            let isStale = lastUpdate != nil && staleSeconds >= 3
 
-            lineView(status?.system?.name, label: "System", held: status?.system?.isHeld, avoid: status?.system?.avoid)
-            lineView(status?.department?.name, label: "Department", held: status?.department?.isHeld,
-                     avoid: status?.department?.avoid)
-            HStack(alignment: .firstTextBaseline) {
-                Text(status?.channel?.name ?? "Scanning…")
-                    .font(.system(size: 30, weight: .bold, design: .rounded))
-                    .foregroundStyle(isOpen ? Color.green : .white)
-                    .lineLimit(1).minimumScaleFactor(0.5)
-                if status?.channel?.isHeld == true { Tag(text: "HOLD", color: .yellow) }
-                if let avoid = status?.channel?.avoid, avoid != .off { Tag(text: "AVOID", color: .red) }
+            VStack(alignment: .leading, spacing: 8) {
+                HStack {
+                    Text(status?.mode ?? "—").font(.caption.weight(.semibold)).textCase(.uppercase)
+                    if let list = status?.monitorList?.name { Text("· \(list)").font(.caption) }
+                    Spacer()
+                    if isStale {
+                        Text("STALE · \(staleSeconds)s")
+                            .font(.caption.weight(.bold).monospacedDigit())
+                            .padding(.horizontal, 6).padding(.vertical, 2)
+                            .background(Color.orange, in: Capsule())
+                            .foregroundStyle(Color.black)
+                    }
+                    SignalBars(level: status?.property.signal ?? 0)
+                    if let rssi = status?.property.rssi { Text("\(rssi) dBm").font(.caption.monospacedDigit()) }
+                    Text(isOpen ? "RX" : "IDLE")
+                        .font(.caption.weight(.bold))
+                        .padding(.horizontal, 6).padding(.vertical, 2)
+                        .background(isOpen ? Color.green : Color.white.opacity(0.15), in: Capsule())
+                        .foregroundStyle(isOpen ? Color.black : Color.white.opacity(0.7))
+                }
+                .foregroundStyle(.white.opacity(0.75))
+
+                lineView(status?.system?.name, label: "System", held: status?.system?.isHeld, avoid: status?.system?.avoid)
+                lineView(status?.department?.name, label: "Department", held: status?.department?.isHeld,
+                         avoid: status?.department?.avoid)
+                HStack(alignment: .firstTextBaseline) {
+                    Text(status?.channel?.name ?? "Scanning…")
+                        .font(.system(size: 30, weight: .bold, design: .rounded))
+                        .foregroundStyle(isOpen ? Color.green : .white)
+                        .lineLimit(1).minimumScaleFactor(0.5)
+                    if status?.channel?.isHeld == true { Tag(text: "HOLD", color: .yellow) }
+                    if let avoid = status?.channel?.avoid, avoid != .off { Tag(text: "AVOID", color: .red) }
+                }
+                HStack(spacing: 18) {
+                    if let id = status?.channel?.talkgroup { Text(id) }
+                    if let frequency = status?.channel?.frequency ?? status?.siteFrequency?.frequency { Text(frequency) }
+                    if let tone = status?.siteFrequency?.subAudio, tone != "None" { Text(tone) }
+                    if let service = status?.channel?.serviceType { Text(service) }
+                    if let unit = status?.unitID, isOpen { Text(unit) }
+                    Spacer()
+                    if let site = status?.site?.name { Text(site).lineLimit(1) }
+                }
+                .font(.callout.monospacedDigit())
+                .foregroundStyle(.white.opacity(0.8))
             }
-            HStack(spacing: 18) {
-                if let id = status?.channel?.talkgroup { Text(id) }
-                if let frequency = status?.channel?.frequency ?? status?.siteFrequency?.frequency { Text(frequency) }
-                if let tone = status?.siteFrequency?.subAudio, tone != "None" { Text(tone) }
-                if let service = status?.channel?.serviceType { Text(service) }
-                if let unit = status?.unitID, isOpen { Text(unit) }
-                Spacer()
-                if let site = status?.site?.name { Text(site).lineLimit(1) }
-            }
-            .font(.callout.monospacedDigit())
-            .foregroundStyle(.white.opacity(0.8))
+            .padding(18)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(
+                LinearGradient(colors: [Color(white: 0.13), Color(white: 0.07)], startPoint: .top, endPoint: .bottom),
+                in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
+                .strokeBorder(isStale ? Color.orange.opacity(0.7) : (isOpen ? Color.green.opacity(0.6) : Color.white.opacity(0.1)),
+                              lineWidth: (isStale || isOpen) ? 2 : 1))
+            .animation(.easeOut(duration: 0.2), value: isOpen)
         }
-        .padding(18)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(
-            LinearGradient(colors: [Color(white: 0.13), Color(white: 0.07)], startPoint: .top, endPoint: .bottom),
-            in: RoundedRectangle(cornerRadius: 14, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
-            .strokeBorder(isOpen ? Color.green.opacity(0.6) : Color.white.opacity(0.1), lineWidth: isOpen ? 2 : 1))
-        .animation(.easeOut(duration: 0.2), value: isOpen)
     }
 
     @ViewBuilder
@@ -416,12 +429,14 @@ private struct ListenPanel: View {
                 Button {
                     Task { audio.isOn ? await audio.stop() : await audio.start(host: host) }
                 } label: {
-                    Label(audio.isOn ? "Stop" : "Listen", systemImage: audio.isOn ? "stop.fill" : "play.fill")
-                        .frame(minWidth: 80)
+                    Label(audio.isStopping ? "Stopping…" : (audio.isOn ? "Stop" : "Listen"),
+                          systemImage: audio.isOn ? "stop.fill" : "play.fill")
+                        .frame(minWidth: 88)
                 }
                 .buttonStyle(.borderedProminent)
                 .tint(audio.isOn ? .red : .accentColor)
                 .controlSize(.large)
+                .disabled(audio.isStopping)
 
                 Button { audio.isMuted.toggle() } label: {
                     Image(systemName: audio.isMuted ? "speaker.slash.fill" : "speaker.wave.2.fill")
@@ -486,6 +501,9 @@ private struct ListenPanel: View {
             }
             if case let .failed(why) = audio.phase {
                 Text(why).font(.caption).foregroundStyle(.red)
+            } else if !audio.isOn, audio.isSessionKeptAlive {
+                Text("Audio connection kept open to avoid an SDS200 firmware 1.26.01 reconnect bug; Listen resumes instantly.")
+                    .font(.caption).foregroundStyle(.secondary)
             }
         }
     }

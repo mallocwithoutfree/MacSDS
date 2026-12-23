@@ -172,7 +172,17 @@ Read-only only: `GLT` (documented) and RTSP. Captures in `LocalData/captures/` a
   VOL 4-8 had RMS 100-870 and peaks up to 7676; at VOL 20, RMS up to 1676 and peaks 11388; last
   night at VOL 2, peak 10364. A 2 -> 20 change would be about 20 dB if the stream followed the knob;
   levels vary only with the talker. **The network stream ignores the volume knob.** The app's
-  remote-listening volume is app-side gain; `VOL` only sets the scanner's speaker. Not tested:
+  remote-listening volume is app-side gain; `VOL` only sets the scanner's speaker.
+- **Firmware 1.26.01 RTSP reconnect bug (verified 2026-12-22 on the test SDS200):** TCP port 554
+  accepts only **one** TCP connection per boot. Closing that first connection — even after a bare
+  `OPTIONS` with no `SETUP`/`PLAY`/`TEARDOWN`, no `PSI,500`, and no audio — causes the very next
+  TCP connection to port 554 to time out and leaves port 554 returning `Connection refused` (while
+  ICMP ping and UDP 50536 `MDL`/`VER` stay alive) until a power cycle. Reproduced identically with:
+  (a) graceful TCP `FIN`, 0 s gap; (b) graceful TCP `FIN`, 5 s gap; (c) full `TEARDOWN` + `FIN`
+  after `PLAY`, 750 ms gap (also wedged UDP 50536 when `PSI,500` was active); (d) TCP `RST`
+  (`SO_LINGER` `{1, 0}`), 5 s gap. Workaround in MacSDS: keep the single RTSP TCP connection open
+  for the whole scanner session; Stop silences local playback and stops recording without closing
+  port 554, and `TEARDOWN` runs only on scanner disconnect or app quit. Not tested:
   VOL 0 (does knob-zero mute the stream?).
 - **macOS firewall (probable cause, not proven)**: a first 20 s attempt with Homebrew Python 3.15.3,
   which is not in the application firewall's allow list, got **zero** RTP packets although every RTSP

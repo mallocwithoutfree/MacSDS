@@ -43,6 +43,8 @@ public actor NetworkAudioSession {
     private var rtsp: RTSPClient?
     private var keepAlive: Task<Void, Never>?
     private var watchdog: Task<Void, Never>?
+    private var desiredVolume: Float = 1.0
+    private var isListening = false
     /// How long without RTP counts as "no packets".
     private let silenceLimit: Duration = .seconds(3)
     private let keepAliveInterval: Duration = .seconds(15)
@@ -53,10 +55,29 @@ public actor NetworkAudioSession {
     }
 
     public var volume: Float {
-        get { player.volume }
+        get { desiredVolume }
     }
 
-    public func setVolume(_ volume: Float) { player.volume = volume }
+    public func setVolume(_ volume: Float) {
+        desiredVolume = max(0, min(volume, 1))
+        player.volume = isListening ? desiredVolume : 0
+    }
+
+    /// Silences speaker playback and stops any active recording while keeping the RTSP TCP
+    /// connection open. Avoids closing and reopening port 554 (which kills the RTSP server on
+    /// SDS200 firmware 1.26.01).
+    @discardableResult
+    public func pausePlayback() -> URL? {
+        isListening = false
+        player.volume = 0
+        return recorder.stop()
+    }
+
+    /// Un-silences speaker playback on the already-open RTSP session.
+    public func resumePlayback() {
+        isListening = true
+        player.volume = desiredVolume
+    }
 
     public var statistics: Statistics {
         let counters = receiver?.statistics ?? RTPReceiver.Counters()
@@ -82,6 +103,8 @@ public actor NetworkAudioSession {
     public func start() async throws {
         guard state == .idle else { return }
         set(.starting)
+        isListening = true
+        player.volume = desiredVolume
         let player = self.player
         let recorder = self.recorder
         let receiver = RTPReceiver(source: host) { packet in
@@ -150,6 +173,8 @@ public actor NetworkAudioSession {
         if case .stopped = state { return }
         keepAlive?.cancel()
         watchdog?.cancel()
+        isListening = false
+        player.volume = 0
         _ = recorder.stop()
         await rtsp?.stop()
         rtsp = nil

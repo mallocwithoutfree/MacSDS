@@ -95,7 +95,9 @@ final class AudioModel {
                 self.statistics = await session.statistics
                 let active = await session.isRecording
                 if self.isRecording && !active {
-                    self.lastRecordingURL = self.recordingURL
+                    if let url = self.recordingURL, FileManager.default.fileExists(atPath: url.path) {
+                        self.lastRecordingURL = url
+                    }
                     self.recordingURL = nil
                 }
                 self.isRecording = active

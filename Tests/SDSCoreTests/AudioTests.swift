@@ -387,4 +387,20 @@ struct AudioRecorderTests {
         #expect(recorder.lastError == nil)
         #expect(recorder.framesWritten == 960)
     }
+
+    @Test("Deletes empty recording file when no audio frames were written")
+    func deletesEmptyFile() throws {
+        let tempDir = FileManager.default.temporaryDirectory
+            .appendingPathComponent("MacSDS-AudioRecorderEmptyTests-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: tempDir) }
+
+        let url = AudioRecorder.makeRecordingURL(in: tempDir)
+        let recorder = AudioRecorder()
+        try recorder.start(writingTo: url)
+        #expect(FileManager.default.fileExists(atPath: url.path))
+
+        let finished = recorder.stop()
+        #expect(finished == nil)
+        #expect(!FileManager.default.fileExists(atPath: url.path))
+    }
 }

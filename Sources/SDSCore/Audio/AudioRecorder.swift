@@ -102,17 +102,24 @@ public final class AudioRecorder: @unchecked Sendable {
     }
 
     /// Stops recording, finalizes the M4A file, and returns its URL (or nil if not recording).
+    /// Deletes the file and returns nil when no frames were written.
     @discardableResult
     public func stop() -> URL? {
         queue.sync {
-            let finished = state.withLock { current -> URL? in
+            let (finished, frames) = state.withLock { current -> (URL?, Int64) in
                 let url = current.fileURL
+                let count = current.framesWritten
                 current.fileURL = nil
-                return url
+                return (url, count)
             }
             file = nil
             format = nil
             expectedSequence = nil
+            guard let finished else { return nil }
+            if frames == 0 {
+                try? FileManager.default.removeItem(at: finished)
+                return nil
+            }
             return finished
         }
     }

@@ -6,6 +6,7 @@ struct SettingsView: View {
     @State private var password = ""
     @State private var status: String?
     @State private var loaded = false
+    @State private var recordingsFolder = AudioModel.currentRecordingsFolder
 
     var body: some View {
         Form {
@@ -24,6 +25,29 @@ struct SettingsView: View {
                 Text("Uniden update server")
             } footer: {
                 Text("The login for ftp.homepatrol.com, where Uniden publishes master databases and firmware. Kept in your Keychain (\"\(UpdateLogin.keychainService)\"), shared with the sdscard tool.")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
+            Section {
+                Text(recordingsFolder.path)
+                    .font(.callout)
+                    .foregroundStyle(.secondary)
+                    .lineLimit(1)
+                    .truncationMode(.middle)
+                HStack {
+                    Button("Choose Folder…") {
+                        if let url = AudioModel.chooseRecordingsFolder() {
+                            recordingsFolder = url
+                        }
+                    }
+                    Button("Open in Finder") {
+                        AudioModel.revealFolder(recordingsFolder)
+                    }
+                }
+            } header: {
+                Text("Audio recordings")
+            } footer: {
+                Text("Recorded SDS200 audio is saved as 8 kHz mono M4A (AAC) files in this folder.")
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }

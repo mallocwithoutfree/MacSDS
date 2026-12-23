@@ -1,3 +1,4 @@
+import AppKit
 import Foundation
 import Observation
 import SDSCore
@@ -15,8 +16,40 @@ final class AudioModel {
         case failed(String)
     }
 
+    static let recordingsFolderKey = "recordingsFolder"
+
+    static var currentRecordingsFolder: URL {
+        if let path = UserDefaults.standard.string(forKey: recordingsFolderKey), !path.isEmpty {
+            return URL(fileURLWithPath: path, isDirectory: true)
+        }
+        return AudioRecorder.defaultRecordingsFolder()
+    }
+
+    static func chooseRecordingsFolder() -> URL? {
+        let panel = NSOpenPanel()
+        panel.title = "Choose Recordings Folder"
+        panel.canChooseFiles = false
+        panel.canChooseDirectories = true
+        panel.canCreateDirectories = true
+        panel.allowsMultipleSelection = false
+        panel.directoryURL = currentRecordingsFolder
+        guard panel.runModal() == .OK, let url = panel.url else { return nil }
+        UserDefaults.standard.set(url.path, forKey: recordingsFolderKey)
+        return url
+    }
+
+    static func revealFolder(_ url: URL) {
+        try? FileManager.default.createDirectory(at: url, withIntermediateDirectories: true)
+        NSWorkspace.shared.open(url)
+    }
+
     private(set) var phase: Phase = .off
     private(set) var statistics = NetworkAudioSession.Statistics()
+    private(set) var isRecording = false
+    private(set) var recordingURL: URL?
+    private(set) var lastRecordingURL: URL?
+    private(set) var recordingDuration: TimeInterval = 0
+    private(set) var recordingError: String?
     var volume: Double = UserDefaults.standard.object(forKey: "audioVolume") as? Double ?? 0.8 {
         didSet {
             UserDefaults.standard.set(volume, forKey: "audioVolume")
@@ -60,6 +93,16 @@ final class AudioModel {
                 try? await Task.sleep(for: .milliseconds(500))
                 guard let self, self.session === session else { return }
                 self.statistics = await session.statistics
+                let active = await session.isRecording
+                if self.isRecording && !active {
+                    self.lastRecordingURL = self.recordingURL
+                    self.recordingURL = nil
+                }
+                self.isRecording = active
+                self.recordingDuration = await session.recordingDuration
+                if let error = await session.recordingError {
+                    self.recordingError = error
+                }
             }
         }
         do {
@@ -69,8 +112,45 @@ final class AudioModel {
         }
     }
 
+    func startRecording() async {
+        guard let session, isOn else { return }
+        recordingError = nil
+        let folder = Self.currentRecordingsFolder
+        let url = AudioRecorder.makeRecordingURL(in: folder)
+        do {
+            try await session.startRecording(to: url)
+            isRecording = true
+            recordingURL = url
+            recordingDuration = 0
+        } catch {
+            recordingError = "Could not start recording: \(error.localizedDescription)"
+        }
+    }
+
+    func stopRecording() async {
+        guard let session else { return }
+        if let finished = await session.stopRecording() {
+            lastRecordingURL = finished
+        }
+        isRecording = false
+        recordingURL = nil
+    }
+
+    func revealLastRecording() {
+        if let url = lastRecordingURL, FileManager.default.fileExists(atPath: url.path) {
+            NSWorkspace.shared.activateFileViewerSelecting([url])
+        } else {
+            Self.revealFolder(Self.currentRecordingsFolder)
+        }
+    }
+
     func stop() async {
         guard let session else { return }
+        if let finished = await session.stopRecording() {
+            lastRecordingURL = finished
+        }
+        isRecording = false
+        recordingURL = nil
         self.session = nil
         watcher?.cancel()
         poller?.cancel()

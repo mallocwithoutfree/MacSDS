@@ -1,3 +1,4 @@
+import AVFoundation
 import Darwin
 import Foundation
 import Synchronization
@@ -328,4 +329,62 @@ struct RTPTests {
             .appendingPathComponent("LocalData/audio/sds200-2026-12-16-home/rtp.jsonl")
         return FileManager.default.fileExists(atPath: url.path) ? url : nil
     }()
+}
+
+@Suite("AudioRecorder", .timeLimit(.minutes(1)))
+struct AudioRecorderTests {
+    @Test("Records 8 kHz mono samples to a readable M4A file")
+    func writesM4A() throws {
+        let tempDir = FileManager.default.temporaryDirectory
+            .appendingPathComponent("MacSDS-AudioRecorderTests-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: tempDir) }
+
+        let url = AudioRecorder.makeRecordingURL(in: tempDir)
+        #expect(url.pathExtension == "m4a")
+        #expect(url.lastPathComponent.hasPrefix("MacSDS-"))
+
+        let recorder = AudioRecorder()
+        #expect(!recorder.isRecording)
+        try recorder.start(writingTo: url)
+        #expect(recorder.isRecording)
+
+        // 10 packets of 320 samples (40 ms each = 0.4 s total) of a 1 kHz tone
+        let sampleRate = AudioRecorder.sampleRate
+        let tone: [Float] = (0..<320).map { Float(sin(2.0 * .pi * 1000.0 * Double($0) / sampleRate)) * 0.5 }
+        for seq in 0..<10 {
+            recorder.append(sequence: UInt16(seq), samples: tone)
+        }
+
+        let finished = recorder.stop()
+        #expect(finished == url)
+        #expect(!recorder.isRecording)
+        #expect(recorder.lastError == nil)
+        #expect(recorder.framesWritten == 3200)
+        #expect(recorder.stop() == nil)
+
+        let file = try AVAudioFile(forReading: url)
+        #expect(file.fileFormat.channelCount == 1)
+        #expect(file.length >= 3200)
+    }
+
+    @Test("Skips late/duplicate packets and fills small gaps with silence")
+    func gapFillAndDedupe() throws {
+        let tempDir = FileManager.default.temporaryDirectory
+            .appendingPathComponent("MacSDS-AudioRecorderGapTests-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: tempDir) }
+
+        let url = AudioRecorder.makeRecordingURL(in: tempDir)
+        let recorder = AudioRecorder()
+        try recorder.start(writingTo: url)
+
+        let packet = [Float](repeating: 0.1, count: 320)
+        recorder.append(sequence: 10, samples: packet)  // 320
+        recorder.append(sequence: 12, samples: packet)  // +320 silence + 320 = 960
+        recorder.append(sequence: 11, samples: packet)  // late, dropped
+        recorder.append(sequence: 12, samples: packet)  // duplicate, dropped
+        recorder.stop()
+
+        #expect(recorder.lastError == nil)
+        #expect(recorder.framesWritten == 960)
+    }
 }

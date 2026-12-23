@@ -431,8 +431,54 @@ private struct ListenPanel: View {
                 Slider(value: $audio.volume, in: 0...1)
                     .frame(maxWidth: 260)
                     .disabled(audio.isMuted)
+
+                Divider().frame(height: 22)
+
+                Button {
+                    Task { audio.isRecording ? await audio.stopRecording() : await audio.startRecording() }
+                } label: {
+                    Label(audio.isRecording ? "Stop Rec" : "Record",
+                          systemImage: audio.isRecording ? "stop.circle.fill" : "record.circle")
+                        .frame(minWidth: 88)
+                }
+                .buttonStyle(.bordered)
+                .tint(audio.isRecording ? .red : .primary)
+                .disabled(!audio.isOn)
+                .help(audio.isOn ? (audio.isRecording ? "Stop recording and save M4A file" : "Record audio to an M4A file") : "Start listening to record audio")
+
+                Menu {
+                    Button("Reveal Recordings Folder") { AudioModel.revealFolder(AudioModel.currentRecordingsFolder) }
+                    Button("Choose Recordings Folder…") { _ = AudioModel.chooseRecordingsFolder() }
+                } label: {
+                    Image(systemName: "folder")
+                }
+                .menuStyle(.borderlessButton)
+                .fixedSize()
+                .help("Recordings folder")
+
                 Spacer()
                 status
+            }
+            if audio.isRecording {
+                HStack(spacing: 6) {
+                    Circle().fill(.red).frame(width: 8, height: 8)
+                    Text("Recording \(formattedDuration(audio.recordingDuration))")
+                        .font(.caption.monospacedDigit())
+                        .foregroundStyle(.red)
+                    if let name = audio.recordingURL?.lastPathComponent {
+                        Text("· \(name)").font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+            } else if let last = audio.lastRecordingURL {
+                HStack(spacing: 6) {
+                    Text("Saved \(last.lastPathComponent)").font(.caption).foregroundStyle(.secondary)
+                    Button("Reveal in Finder") { audio.revealLastRecording() }
+                        .buttonStyle(.link)
+                        .font(.caption)
+                }
+            }
+            if let error = audio.recordingError {
+                Text(error).font(.caption).foregroundStyle(.red)
             }
             if case .noPackets = audio.phase {
                 Text("The scanner accepted the audio session but no sound packets are arriving. The Mac's firewall is the usual cause: allow incoming connections for MacSDS in System Settings › Network › Firewall.")
@@ -459,5 +505,16 @@ private struct ListenPanel: View {
                     .font(.caption).foregroundStyle(.secondary).monospacedDigit()
             }
         }
+    }
+
+    private func formattedDuration(_ seconds: TimeInterval) -> String {
+        let total = max(0, Int(seconds))
+        let hours = total / 3600
+        let minutes = (total % 3600) / 60
+        let secs = total % 60
+        if hours > 0 {
+            return String(format: "%d:%02d:%02d", hours, minutes, secs)
+        }
+        return String(format: "%02d:%02d", minutes, secs)
     }
 }

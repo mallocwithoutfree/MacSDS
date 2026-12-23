@@ -37,8 +37,11 @@ public final class AudioPlayer: @unchecked Sendable {
 
     public func push(_ packet: RTPPacket) {
         guard packet.payloadType == 0 else { return }
-        let samples = MuLaw.samples(packet.payload)
-        shared.buffer.withLock { $0.push(sequence: packet.sequence, samples: samples) }
+        push(sequence: packet.sequence, samples: MuLaw.samples(packet.payload))
+    }
+
+    public func push(sequence: UInt16, samples: [Float]) {
+        shared.buffer.withLock { $0.push(sequence: sequence, samples: samples) }
     }
 
     public func start() throws {

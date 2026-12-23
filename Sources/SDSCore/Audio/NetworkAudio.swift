@@ -38,6 +38,7 @@ public actor NetworkAudioSession {
     private let stateContinuation: AsyncStream<State>.Continuation
 
     private let player = AudioPlayer()
+    private let recorder = AudioRecorder()
     private var receiver: RTPReceiver?
     private var rtsp: RTSPClient?
     private var keepAlive: Task<Void, Never>?
@@ -64,11 +65,31 @@ public actor NetworkAudioSession {
                           lastPacket: counters.lastPacket)
     }
 
+    public var isRecording: Bool { recorder.isRecording }
+    public var recordingURL: URL? { recorder.fileURL }
+    public var recordingDuration: TimeInterval { recorder.duration }
+    public var recordingError: String? { recorder.lastError }
+
+    public func startRecording(to url: URL) throws {
+        try recorder.start(writingTo: url)
+    }
+
+    @discardableResult
+    public func stopRecording() -> URL? {
+        recorder.stop()
+    }
+
     public func start() async throws {
         guard state == .idle else { return }
         set(.starting)
         let player = self.player
-        let receiver = RTPReceiver(source: host) { packet in player.push(packet) }
+        let recorder = self.recorder
+        let receiver = RTPReceiver(source: host) { packet in
+            guard packet.payloadType == 0 else { return }
+            let samples = MuLaw.samples(packet.payload)
+            player.push(sequence: packet.sequence, samples: samples)
+            recorder.append(sequence: packet.sequence, samples: samples)
+        }
         self.receiver = receiver
         do {
             let port = try receiver.open()
@@ -129,6 +150,7 @@ public actor NetworkAudioSession {
         if case .stopped = state { return }
         keepAlive?.cancel()
         watchdog?.cancel()
+        _ = recorder.stop()
         await rtsp?.stop()
         rtsp = nil
         receiver?.close()
